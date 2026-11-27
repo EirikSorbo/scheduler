@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#3b82f6">
+    <meta name="theme-color" content="#18181b">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -11,635 +11,468 @@
     <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC">
     <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC">
     <script>
-        const _manifest = {name:'Schedule — Meeting Planner',short_name:'Schedule',start_url:'/scheduler/',display:'standalone',scope:'/scheduler/',theme_color:'#3b82f6',background_color:'#f0f7ff',icons:[{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC',sizes:'192x192',type:'image/png'},{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAJxklEQVR4nO3dS27iQBRAUafFblgaA9bCgKWxHvcoUrpF+CROjOueswBUg7xXN7ZC3uZ5nicAIOXP2gcAAH6fAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCdmsfAJZ2Pl0W+6zDcb/YZ/G7/BzAbZ4AAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABL3N8zyvfQhe3/l0WfsIwIMOx/3aR2ADBABXufBhHIKAawQA/3Dxw7iEAB8JAKZpcvFDiRBgmgRAnosfuoRAm78CCHP5Q5sd0CYAogw+ME12QZlXADGGHfiMVwItngCEuPyBW+yIFgEQYbCBR9gVHQIAAIIEQICiB55hZzQIgMEZZOAr7I7xCYCBGWDgO+yQsQkAAAgSAINS7sAS7JJxCQAACBIAA1LswJLslDEJAAAI8r8ABvPTpe67wuF1mX+esVv7AGyDwYfX9z6nHtnzCK8AuMvlD9tiZnmEAOAmiwS2yexyjwAYyNKP/SwQ2LalZ9irhbEIAAAIEgBc5bd/GINZ5jMCAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQbu0D8JrOp8vaRwDgB3kCAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCBfBMRVh+N+7SMAC/HFXlzjCQAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECgKvOp8vaRwAWYJb5jAAAgCABMJDDcb/o5/nNAbZt6RleesewLgHATSIAtsnsco8A4C6LBLbFzPKI3doHYBveF4pHgPC6XPw8422e53ntQ7AsSwBYmvgfj1cAABAkAAak1IEl2SljEgAAECQABqXYgSXYJeMSAAAQJAAGptyB77BDxiYABmeAga+wO8YnAAIMMvAMO6NBAABAkACIUPTAI+yKDgEQYrCBW+yIFv8LIMr/CwDeufibPAGIMvDANNkFZQIgzOBDmx3Q5hUA0zR5JQAlLn6mSQDwHyEA43Lx85EA4CohAONw8XONAOAhggC2w4XPIwQAAAT5KwAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABD0F9FH0buqWSHVAAAAAElFTkSuQmCC',sizes:'512x512',type:'image/png',purpose:'any maskable'}]};
+        const _manifest = {name:'Schedule — Meeting Planner',short_name:'Schedule',start_url:'/scheduler/',display:'standalone',scope:'/scheduler/',theme_color:'#18181b',background_color:'#f5f5f6',icons:[{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC',sizes:'192x192',type:'image/png'},{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAJxklEQVR4nO3dS27iQBRAUafFblgaA9bCgKWxHvcoUrpF+CROjOueswBUg7xXN7ZC3uZ5nicAIOXP2gcAAH6fAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCdmsfAJZ2Pl0W+6zDcb/YZ/G7/BzAbZ4AAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABL3N8zyvfQhe3/l0WfsIwIMOx/3aR2ADBABXufBhHIKAawQA/3Dxw7iEAB8JAKZpcvFDiRBgmgRAnosfuoRAm78CCHP5Q5sd0CYAogw+ME12QZlXADGGHfiMVwItngCEuPyBW+yIFgEQYbCBR9gVHQIAAIIEQICiB55hZzQIgMEZZOAr7I7xCYCBGWDgO+yQsQkAAAgSAINS7sAS7JJxCQAACBIAA1LswJLslDEJAAAI8r8ABvPTpe67wuF1mX+esVv7AGyDwYfX9z6nHtnzCK8AuMvlD9tiZnmEAOAmiwS2yexyjwAYyNKP/SwQ2LalZ9irhbEIAAAIEgBc5bd/GINZ5jMCAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQbu0D8JrOp8vaRwDgB3kCAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCBfBMRVh+N+7SMAC/HFXlzjCQAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECgKvOp8vaRwAWYJb5jAAAgCABMJDDcb/o5/nNAbZt6RleesewLgHATSIAtsnsco8A4C6LBLbFzPKI3doHYBveF4pHgPC6XPw8422e53ntQ7AsSwBYmvgfj1cAABAkAAak1IEl2SljEgAAECQABqXYgSXYJeMSAAAQJAAGptyB77BDxiYABmeAga+wO8YnAAIMMvAMO6NBAABAkACIUPTAI+yKDgEQYrCBW+yIFv8LIMr/CwDeufibPAGIMvDANNkFZQIgzOBDmx3Q5hUA0zR5JQAlLn6mSQDwHyEA43Lx85EA4CohAONw8XONAOAhggC2w4XPIwQAAAT5KwAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABD0F9FH0buqWSHVAAAAAElFTkSuQmCC',sizes:'512x512',type:'image/png',purpose:'any maskable'}]};
         const _blob = new Blob([JSON.stringify(_manifest)], {type:'application/manifest+json'});
         document.head.insertAdjacentHTML('beforeend','<link rel="manifest" href="'+URL.createObjectURL(_blob)+'">');
     </script>
     <title>Schedule</title>
-    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
+        /* ═══════════════════════════════════════════════════════════════════
+           DESIGN v2.30: samme stil som Prosjekt-planlegger i Kontor-temaet.
+           Mørk toppstripe, grått sidepanel for admin, mono-etiketter i store
+           bokstaver, svarte gruppeblokker med teller, tynne linjer.
+           Alle farger er variabler her; ny CSS skal bruke dem, ikke faste koder.
+           Mål i rem (skaleres med html-skriftstørrelsen), kanter/skygger i px.
+           ═══════════════════════════════════════════════════════════════════ */
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
         :root {
-            --primær: #3b82f6;
-            --primær-lys: #eff6ff;
-            --primær-mørk: #1e3a5f;
-            --primær-mid: #bfdbfe;
-            --tekst: #1e3a5f;
-            --tekst-sek: #4b7ab0;
-            --kant: #bfdbfe;
-            --bg: #f0f7ff;
-            --hvit: #ffffff;
-            --r: 12px;
-            --rs: 8px;
+            --blekk:       #18181b;   /* tekst, streker, svarte blokker */
+            --papir:       #f5f5f6;   /* bakgrunn */
+            --papir-lys:   #ffffff;   /* kort, felt, tabeller */
+            --sand:        #ececef;   /* sidepanel */
+            --topp:        #18181b;   /* toppstripe */
+            --aksent:      #5b5bd6;
+            --aksent-mørk: #4848c4;
+            --aksent-lys:  #e8e8fb;
+            --aksent-mid:  #bdbdf0;
+            --blå:         #2563eb;
+            --gul:         #fde68a;
+            --fare:        #dc2626;
+            --fare-lys:    #fde2e2;
+            --ok:          #2f7d4f;
+            --dempet:      #6b6b74;
+            --svak:        #b4b4bb;   /* dager som ikke kan velges */
+            --linje:       #e3e3e8;   /* svak skillelinje */
+            --ramme-farge: #d4d4d8;
+            --plassholder: #a1a1aa;
+            --lys:         #ffffff;   /* tekst på mørk eller farget bunn */
+            --lys-dempet:  rgba(255,255,255,.75);
+            --topp-tekst:  #e4e4e7;
+            --topp-dempet: #a1a1aa;
+            --hover:       rgba(253,230,138,.38);
+            --hover-mork:  rgba(24,24,27,.05);
+            --hover-lys:   rgba(255,255,255,.1);
+            --overlay:     rgba(24,24,27,.4);
+            --skygge:      0 1px 2px rgba(24,24,27,.06), 0 4px 14px rgba(24,24,27,.07);
+            --skygge-stor: 0 12px 32px rgba(24,24,27,.14);
+            --ramme:       1px solid var(--ramme-farge);
+            --hjorne:      6px;
+            --app-bredde:  82.5rem;
+            --font: 'Inter', system-ui, -apple-system, sans-serif;
+            --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+
+            /* Gamle navn fra før v2.30, beholdt som alias */
+            --primær: var(--aksent); --primær-lys: var(--aksent-lys); --primær-mørk: var(--aksent-mørk);
+            --primær-mid: var(--aksent-mid); --tekst: var(--blekk); --tekst-sek: var(--dempet);
+            --kant: var(--ramme-farge); --bg: var(--papir); --hvit: var(--papir-lys);
+            --r: var(--hjorne); --rs: var(--hjorne);
         }
+
+        html { font-size: 100%; }
+        @media screen and (min-width: 900px) { html { font-size: 92%; } }
 
         body {
-            font-family: 'Nunito', sans-serif;
-            background: var(--bg);
-            color: var(--tekst);
-            min-height: 100vh;
-            font-size: 15px;
-            line-height: 1.5;
+            font-family: var(--font); background: var(--papir); color: var(--blekk);
+            min-height: 100vh; font-size: 0.9375rem; line-height: 1.5; -webkit-font-smoothing: antialiased;
         }
+        button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+        :focus-visible { outline: 2px solid var(--blå); outline-offset: 2px; }
+        [hidden] { display: none !important; }
 
-        /* ── Login Overlay ── */
+        /* ── Innlogging ── */
         #loginOverlay {
-            display: flex;
-            position: fixed;
-            inset: 0;
-            background: var(--bg);
-            z-index: 9999;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            gap: 24px;
+            display: flex; position: fixed; inset: 0; z-index: 9999; background: var(--papir);
+            align-items: center; justify-content: center; padding: 1rem;
         }
-
-        #loginOverlay button {
-            background: #3b82f6;
-            color: white;
-            border: none;
-            border-radius: 10px;
-            padding: 13px 28px;
-            font-family: 'Syne', sans-serif;
-            font-weight: 700;
-            font-size: 14px;
-            cursor: pointer;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-            transition: all 0.2s;
+        .login-kort {
+            width: 100%; max-width: 22.5rem; background: var(--papir-lys); border: var(--ramme);
+            border-radius: var(--hjorne); box-shadow: var(--skygge); padding: 2.25rem 2rem 1.75rem;
+            display: grid; gap: 1.125rem;
         }
+        .login-logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 800; font-size: 1.125rem; }
+        .login-tekst { color: var(--dempet); }
+        .login-kort .knapp { width: 100%; padding: 0.75rem 1rem; }
+        .login-versjon { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .08em; color: var(--dempet); }
 
-        #loginOverlay button:hover {
-            opacity: 0.9;
-            transform: translateY(-2px);
-            box-shadow: 0 4px 12px rgba(59,130,246,0.3);
+        /* ── Toppstripe ── */
+        .toppstripe {
+            background: var(--topp); color: var(--lys); height: 4rem; display: flex; align-items: center;
+            justify-content: space-between; gap: 1rem; padding: 0 1.375rem; position: sticky; top: 0; z-index: 100;
         }
-
-        /* ── Header ── */
-        header {
-            background: var(--hvit);
-            border-bottom: 1px solid var(--kant);
-            padding: 0 20px;
-            display: none;
-            align-items: center;
-            justify-content: space-between;
-            height: 100px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
+        #appHeader { display: none; }   /* vises for admin fra JS */
+        .logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 800; font-size: 0.9375rem; letter-spacing: .02em; min-width: 0; }
+        .logo-rute {
+            width: 2.125rem; height: 2.125rem; border-radius: var(--hjorne); background: var(--aksent); color: var(--lys);
+            display: grid; place-items: center; font-weight: 900; font-size: 1.0625rem; flex-shrink: 0;
         }
-
-        .logo {
-            font-family: 'Syne', sans-serif;
-            font-weight: 700;
-            font-size: 17px;
-            color: var(--primær);
-            letter-spacing: -0.3px;
+        .logo .app-version { font-family: var(--mono); font-size: 0.6875rem; font-weight: 500; letter-spacing: .06em; color: var(--topp-dempet); }
+        .topp-hoyre { display: flex; align-items: center; gap: 0.625rem; color: var(--topp-tekst); min-width: 0; }
+        .bruker-navn, .arrangor { font-size: 0.8125rem; color: var(--topp-dempet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+        .avatar {
+            width: 2.375rem; height: 2.375rem; border-radius: 50%; background: var(--blå); color: var(--lys); flex-shrink: 0;
+            display: grid; place-items: center; font-weight: 800; font-size: 0.8125rem; letter-spacing: .02em;
         }
-
-        .header-handlinger { display: flex; flex-direction: column; align-items: center; gap: 2px; }
-
-        .bruker-navn { font-weight: 600; color: var(--tekst); font-size: 0.9em; }
-        .bruker-rolle { font-size: 0.8em; color: var(--tekst-sek); text-align: right; }
-
         .header-knapp {
-            width: 36px; height: 36px;
-            border-radius: 50%;
-            border: 1px solid var(--kant);
-            background: var(--hvit);
-            cursor: pointer;
-            display: flex; align-items: center; justify-content: center;
-            color: var(--tekst-sek);
-            font-size: 16px;
-            transition: all 0.15s;
+            width: 2.375rem; height: 2.375rem; border-radius: var(--hjorne); color: var(--topp-tekst);
+            display: grid; place-items: center; flex-shrink: 0;
         }
-        .header-knapp:hover { background: var(--primær-lys); color: var(--primær); border-color: var(--primær-mid); }
+        .header-knapp:hover { background: var(--hover-lys); color: var(--lys); }
+        @media (max-width: 600px) { .bruker-navn { display: none; } .toppstripe { padding: 0 1rem; } }
 
-        /* ── Paneler ── */
+        /* ── Paneler og oppsett ── */
         .panel { display: none; }
         .panel.aktiv { display: block; }
-
-        main { max-width: 1000px; margin: 0 auto; padding: 20px 12px 64px; }
-
-        /* ── Admin Grid ── */
-        .admin-grid { display: flex; flex-direction: column; gap: 20px; }
-
-        .admin-toprad {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-bottom: 12px;
-        }
-        .admin-toprad .legg-til-knapp {
-            margin: 0;
-            width: auto;
-            padding: 8px 16px;
-        }
-
-        .kort { background: var(--hvit); border-radius: var(--r); border: 1px solid var(--kant); overflow: hidden; }
-
-        .kort-header { padding: 16px 20px; border-bottom: 1px solid var(--kant); background: var(--primær-lys); }
-
-        .kort-tittel {
-            font-family: 'Syne', sans-serif;
-            font-weight: 700; font-size: 14px;
-            color: var(--primær-mørk);
-            text-transform: uppercase; letter-spacing: 0.3px;
-        }
-
-        .møte-liste {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            padding: 12px 16px;
-        }
-
-        .møte-item {
-            padding: 8px 16px;
-            border-radius: 20px;
-            border: 2px solid var(--kant);
-            background: var(--hvit);
-            cursor: pointer;
-            transition: all 0.15s;
-            border-left: 2px solid var(--kant);
-        }
-        .møte-item:hover { background: var(--primær-lys); border-color: var(--primær-mid); }
-        .møte-item.aktiv { background: var(--primær-lys); border-color: var(--primær); }
-
-        .møte-tittel { font-weight: 700; font-size: 13px; color: var(--tekst); }
-        .møte-meta { font-size: 11px; color: var(--tekst-sek); margin-top: 2px; }
-
-        .legg-til-knapp {
-            background: var(--primær); color: white; border: none;
-            border-radius: var(--rs);
-            padding: 9px 16px;
-            font-family: 'Syne', sans-serif; font-weight: 700; font-size: 12px;
-            text-transform: uppercase; letter-spacing: 0.4px;
-            cursor: pointer; transition: background 0.15s;
-        }
-        .legg-til-knapp:hover { background: var(--primær-mørk); }
-
-        .tom-melding { padding: 32px 20px; text-align: center; color: var(--tekst-sek); font-size: 14px; }
-
-        #detaljSection { display: none; }
-        #detaljSection.vis { display: block; }
-
-        .kort-innhold { padding: 20px; }
-
-        .form-gruppe { margin-bottom: 20px; }
-
-        label {
-            display: block; font-weight: 700; margin-bottom: 8px;
-            color: var(--tekst); font-size: 0.95em; font-family: 'Syne', sans-serif;
-        }
-
-        input[type="text"], input[type="datetime-local"], textarea {
-            width: 100%; padding: 10px 12px;
-            border: 2px solid var(--kant); border-radius: var(--rs);
-            font-size: 0.95em; font-family: 'Nunito', sans-serif;
-            transition: border-color 0.2s;
-        }
-        input:focus, textarea:focus {
-            outline: none; border-color: var(--primær);
-            box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
-        }
-        textarea { resize: vertical; min-height: 80px; }
-
-        /* ── Hendelsestype-toggle ── */
-        .type-toggle {
-            display: flex; gap: 0;
-            border: 2px solid var(--kant);
-            border-radius: var(--rs);
-            overflow: hidden;
-            margin-bottom: 20px;
-        }
-        .type-toggle button {
-            flex: 1; padding: 9px 16px;
-            border: none; border-radius: 0;
-            background: var(--hvit); color: var(--tekst-sek);
-            font-family: 'Syne', sans-serif; font-weight: 700;
-            font-size: 12px; text-transform: uppercase;
-            letter-spacing: 0.4px; cursor: pointer;
-            transition: all 0.15s;
-            display: inline-flex; align-items: center; justify-content: center; gap: 6px;
-        }
-        .type-toggle button:first-child { border-right: 2px solid var(--kant); }
-        .type-toggle button.aktiv { background: var(--primær); color: white; }
-        .type-toggle button:hover:not(.aktiv) { background: var(--primær-lys); }
-
-        /* ── Månedskalender ── */
-        .maaned-nav {
-            display: flex; align-items: center;
-            justify-content: space-between; margin-bottom: 12px;
-        }
-        .maaned-label {
-            font-family: 'Syne', sans-serif; font-weight: 700;
-            font-size: 14px; color: var(--tekst);
-            text-transform: capitalize;
-        }
-        .maaned-grid {
-            display: grid;
-            grid-template-columns: repeat(7, 1fr);
-            gap: 4px;
-        }
-        .maaned-dag-header {
-            text-align: center;
-            font-family: 'Syne', sans-serif;
-            font-size: 11px; font-weight: 700;
-            color: var(--tekst-sek);
-            text-transform: uppercase;
-            padding: 4px 0;
-        }
-        .maaned-dag {
-            aspect-ratio: 1;
-            display: flex; align-items: center; justify-content: center;
-            border-radius: 8px;
-            font-size: 13px; font-weight: 600;
-            cursor: pointer;
-            border: 2px solid transparent;
-            transition: all 0.15s;
-            color: var(--tekst);
-            background: var(--hvit);
-        }
-        .maaned-dag:hover:not(.tom):not(.fortid) { background: var(--primær-lys); border-color: var(--primær-mid); }
-        .maaned-dag.tom { visibility: hidden; cursor: default; }
-        .maaned-dag.fortid { color: var(--kant); cursor: default; }
-        .maaned-dag.valgt { background: #1d4ed8; color: white; border-color: #1d4ed8; }
-        .maaned-dag.i-dag:not(.valgt) { border-color: var(--primær-mid); }
-        .maaned-dag:hover:not(.tom):not(.fortid):not(.valgt) { background: var(--primær-lys); border-color: var(--primær-mid); }
-        .maaned-dag.valgt:hover { background: #1e40af; border-color: #1e40af; }
-
-        /* Participant-kalender */
-        .deltaker-dag {
-            aspect-ratio: 1;
-            display: flex; flex-direction: column;
-            align-items: center; justify-content: center;
-            border-radius: 8px;
-            font-size: 12px; font-weight: 600;
-            cursor: pointer;
-            border: 2px solid var(--kant);
-            transition: all 0.15s;
-            color: var(--tekst);
-            background: var(--hvit);
-            gap: 2px;
-        }
-        .deltaker-dag.tom { visibility: hidden; cursor: default; }
-        .deltaker-dag .dag-nr { font-size: 13px; font-weight: 700; }
-        .deltaker-dag .dag-svar { font-size: 9px; font-weight: 700; font-family: 'Syne', sans-serif; }
-        .deltaker-dag.kan { background: #d1fae5; color: #065f46; border-color: #6ee7b7; }
-        .timeplan-nav {
-            display: flex; align-items: center; justify-content: space-between;
-            margin-bottom: 12px;
-        }
-        .timeplan-dato {
-            font-family: 'Syne', sans-serif; font-weight: 700;
-            font-size: 14px; color: var(--tekst);
-            text-transform: capitalize;
-        }
-        .timeplan-nav-knapp {
-            background: var(--hvit); border: 1px solid var(--kant);
-            border-radius: var(--rs); width: 32px; height: 32px;
-            display: flex; align-items: center; justify-content: center;
-            cursor: pointer; color: var(--tekst-sek); font-size: 16px;
-            transition: all 0.15s;
-        }
-        .timeplan-nav-knapp:hover { background: var(--primær-lys); color: var(--primær); border-color: var(--primær-mid); }
-
-        .timeplan-grid {
-            position: relative;
-            overflow: hidden;
-            background: var(--hvit);
-        }
-        .timeplan-slot {
-            display: flex; align-items: flex-start;
-            height: 18px;
-            border-bottom: 1px solid var(--kant);
-            cursor: pointer;
-            transition: background 0.1s;
-            position: relative;
-        }
-        .timeplan-slot:last-child { border-bottom: none; }
-        .timeplan-slot:hover { background: var(--primær-lys); }
-        .timeplan-slot.hel-time { border-bottom: 2px solid var(--primær-mid); }
-        .timeplan-slot.halvtime { border-bottom: 1px solid var(--kant); }
-        .timeplan-slot.stiplet { border-bottom: 1px dashed rgba(59,130,246,0.2); }
-        .timeplan-tid {
-            width: 48px; min-width: 48px;
-            font-size: 11px; color: var(--tekst-sek);
-            padding: 3px 6px; font-weight: 600;
-            font-family: 'Syne', sans-serif;
-            border-right: 1px solid var(--kant);
-            background: var(--primær-lys);
-        }
-        .timeplan-slot.hel-time .timeplan-tid { color: var(--primær); }
-        .timeplan-innhold { flex: 1; position: relative; }
-
-        .timeplan-blokk {
-            position: absolute;
-            left: 4px; right: 4px;
-            background: var(--primær);
-            border-radius: 4px;
-            z-index: 2;
-            cursor: pointer;
-            display: flex; align-items: center;
-            padding: 0 8px;
-            font-size: 11px; font-weight: 700;
-            color: white; font-family: 'Syne', sans-serif;
-            transition: opacity 0.15s;
-            overflow: hidden;
-        }
-        .timeplan-blokk:hover { opacity: 0.85; }
-
-        .dato-varighet-rad {
-            display: flex; gap: 8px; margin-bottom: 20px;
-        }
-        .dato-varighet-rad .form-gruppe {
-            width: calc(50% - 4px); margin-bottom: 0; flex: none;
-        }
-        .dato-varighet-rad input[type="date"],
-        .dato-varighet-rad select {
-            -webkit-appearance: none;
-            -moz-appearance: none;
-            appearance: none;
-            width: 100%;
-            box-sizing: border-box;
-            height: 44px;
-            padding: 8px 10px;
-            border: 2px solid var(--kant);
-            border-radius: var(--rs);
-            background: var(--hvit);
-            font-size: 14px;
-            font-family: 'Nunito', sans-serif;
-            color: var(--tekst);
-        }
-        /* Date-input samme stil som resten */
-        input[type="date"] {
-            -webkit-appearance: none; appearance: none;
-            width: 100%; padding: 10px 12px;
-            border: 2px solid var(--kant); border-radius: var(--rs);
-            font-size: 0.95em; font-family: 'Nunito', sans-serif;
-            transition: border-color 0.2s; background: var(--hvit);
-        }
-        input[type="date"]:focus {
-            outline: none; border-color: var(--primær);
-            box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
-        }
-        /* Timeplan med scrollbar */
-        .timeplan-wrapper {
-            height: 280px;
-            overflow-y: auto;
-            border: 1px solid var(--kant);
-            border-radius: var(--rs);
-            scroll-behavior: smooth;
-        }
-        .timeplan-wrapper::-webkit-scrollbar { width: 6px; }
-        .timeplan-wrapper::-webkit-scrollbar-track { background: var(--primær-lys); }
-        .timeplan-wrapper::-webkit-scrollbar-thumb { background: var(--primær-mid); border-radius: 3px; }
-        button {
-            padding: 10px 16px; border: none; border-radius: var(--rs);
-            font-size: 0.95em; font-weight: 600; cursor: pointer;
-            transition: all 0.2s; font-family: 'Syne', sans-serif;
-        }
-        .btn-primær { background: var(--primær); color: white; }
-        .btn-primær:hover { background: var(--primær-mørk); }
-        .btn-sekundær { background: var(--kant); color: var(--tekst); }
-        .btn-sekundær:hover { background: var(--primær-mid); }
-        .btn-fare { background: #f87171; color: white; }
-        .btn-fare:hover { background: #dc2626; }
-
-        .knapp-gruppe { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 20px; }
-        .knapp-gruppe button { flex: 1; min-width: 120px; }
-
-        /* ── Resultater ── */
-        .resultater-tabell { width: 100%; border-collapse: collapse; margin: 16px 0; overflow-x: auto; display: block; }
-        .resultater-tabell th {
-            background: var(--primær-lys); padding: 12px; text-align: left;
-            font-weight: 700; color: var(--primær-mørk);
-            border-bottom: 2px solid var(--kant);
-            font-family: 'Syne', sans-serif; font-size: 12px;
-            white-space: nowrap;
-        }
-        .resultater-tabell td { padding: 12px; border-bottom: 1px solid var(--kant); }
-        .resultater-tabell tr:hover { background: var(--primær-lys); }
-        .stemme-ja { color: #10b981; font-weight: 700; }
-
-        .deling-boks {
-            background: var(--primær-lys); padding: 16px;
-            border-radius: var(--r); margin: 16px 0;
-            border: 2px solid var(--primær-mid);
-            display: flex; gap: 8px;
-        }
-        .deling-boks input { flex: 1; background: var(--hvit); border: 1px solid var(--kant); }
-
-        /* ── Participant ── */
-        /* ── Blå tema for deltaker-panel ── */
-        #deltakerPanel { background: var(--bg); min-height: 100vh; }
-
-        #deltakerPanel .møte-header {
-            background: white;
-            border: 1px solid var(--kant);
-            border-left: 4px solid var(--primær);
-        }
-        #deltakerPanel .møte-header h2 { color: var(--primær); }
-        #deltakerPanel .møte-header p { color: var(--tekst-sek); }
-
-        #deltakerPanel .kort {
-            border-color: var(--kant);
-        }
-
-        #deltakerPanel input[type="text"] {
-            border-color: var(--kant);
-        }
-        #deltakerPanel input[type="text"]:focus {
-            border-color: var(--primær);
-            box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
-        }
-
-        #deltakerPanel label { color: var(--primær-mørk); }
-
-        #deltakerPanel .deling-boks { background: var(--primær-lys); border-color: var(--primær-mid); }
-
-        .møte-header {
-            background: var(--hvit); padding: 24px;
-            border-radius: var(--r); margin-bottom: 24px;
-            border: 1px solid var(--kant); border-left: 4px solid var(--primær);
-        }
-        .møte-header h2 { color: var(--primær); margin-bottom: 8px; font-family: 'Syne', sans-serif; }
-        .møte-header p { color: var(--tekst-sek); font-size: 0.95em; }
-
-        .resultater-deltaker {
-            margin-top: 28px;
-            border-top: 2px solid var(--kant);
-            padding-top: 20px;
-        }
-        .resultater-deltaker-tittel {
-            font-family: 'Syne', sans-serif; font-weight: 700;
-            font-size: 13px; text-transform: uppercase;
-            letter-spacing: 0.4px; color: var(--tekst-sek);
-            margin-bottom: 12px;
-        }
-
-        @media (max-width: 768px) {
-            .knapp-gruppe { flex-direction: column; }
-            .knapp-gruppe button { width: 100%; }
-        }
-
-        /* ── Desktop: narrow participant + login UI ── */
-        @media (min-width: 769px) {
-            #deltakerPanel main {
-                max-width: 780px;
+        .oppsett { display: flex; align-items: stretch; min-height: calc(100vh - 4rem); }
+        #sidepanel { display: none; }
+        .hoved { flex: 1; min-width: 0; padding: 1.5rem 1rem 4.5rem; }
+        @media (min-width: 900px) {
+            #sidepanel {
+                display: block; width: 16.5rem; flex-shrink: 0; background: var(--sand);
+                border-right: 3px solid var(--blekk); padding: 1.75rem 1rem 2.25rem;
+                position: sticky; top: 4rem; height: calc(100vh - 4rem); overflow-y: auto;
             }
-            #loginOverlay > div {
-                width: 360px;
-                background: var(--hvit);
-                border-radius: var(--r);
-                border: 1px solid var(--kant);
-                padding: 40px 32px;
-                box-shadow: 0 4px 24px rgba(59,130,246,0.08);
-            }
+            .hoved { padding: 2rem 2.75rem 4.5rem; }
+            .oppsett { max-width: var(--app-bredde); margin: 0 auto; }
+            .toppstripe { padding-inline: max(1.375rem, calc((100% - var(--app-bredde)) / 2 + 1.375rem)); }
         }
 
-                .mobil-tilbake {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-            background: none;
-            border: none;
-            color: var(--primær);
-            font-family: 'Syne', sans-serif;
-            font-weight: 700;
-            font-size: 14px;
-            padding: 0 0 16px 0;
-            cursor: pointer;
+        /* ── Sidepanel ── */
+        .sp-gruppe { font-family: var(--mono); font-size: 0.75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--dempet); margin: 0 0 0.5rem 1.125rem; }
+        .sp-lenke {
+            display: flex; align-items: center; justify-content: space-between; gap: 0.625rem; width: 100%;
+            padding: 0.5rem 1.125rem; margin-bottom: 2px; border-radius: var(--hjorne);
+            font-size: 1rem; font-weight: 500; color: var(--blekk); text-align: left;
         }
+        .sp-lenke:hover { background: var(--hover-mork); }
+        .sp-lenke.aktiv { background: var(--aksent); color: var(--lys); font-weight: 800; }
+        .sp-tall { font-family: var(--mono); font-size: 0.875rem; font-weight: 400; color: var(--dempet); }
+        .sp-lenke.aktiv .sp-tall { color: var(--lys-dempet); }
+        .sp-skille { height: 1.75rem; }
+        .sp-møte { justify-content: flex-start; gap: 0.875rem; padding: 0.4375rem 1.125rem; }
+        .sp-møte.aktiv { background: var(--blekk); color: var(--lys); font-weight: 600; }
+        .sp-prikk { width: 0.6875rem; height: 0.6875rem; border-radius: 50%; flex-shrink: 0; }
+        .sp-møte-tekst { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.125rem; }
+        .sp-møte-navn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .sp-møte-meta { font-family: var(--mono); font-size: 0.6875rem; font-weight: 400; color: var(--dempet); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .sp-møte.aktiv .sp-møte-meta { color: var(--lys-dempet); }
+        .sp-ny { color: var(--dempet); font-size: 0.9375rem; margin-top: 0.25rem; }
 
+        /* ── Sidehode: mono dato, stor tittel, handlinger ── */
+        .side-hode { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin: 0 0 1.5rem; flex-wrap: wrap; }
+        .side-hode-tekst { min-width: 0; flex: 1 1 20rem; }
+        .side-dato { font-family: var(--mono); color: var(--blå); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 0.375rem; font-weight: 500; }
+        .side-dato:empty { display: none; }
+        .side-tittel { font-weight: 900; font-size: 1.875rem; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; overflow-wrap: anywhere; }
+        .side-besk { color: var(--dempet); margin-top: 0.5rem; max-width: 62ch; white-space: pre-line; overflow-wrap: anywhere; }
+        .side-besk:empty { display: none; }
+        .side-handlinger { display: flex; gap: 0.625rem; flex-wrap: wrap; }
+        .tilbake {
+            font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase;
+            color: var(--dempet); display: inline-flex; align-items: center; gap: 0.375rem; margin: 0 0 1rem;
+        }
+        .tilbake:hover { color: var(--blekk); }
+
+        /* ── Gruppeoverskrift: blokk + strek + teller ── */
+        .gruppe { display: flex; align-items: center; gap: 0.75rem; margin: 2rem 0 0.875rem; }
+        .gruppe:first-child { margin-top: 0; }
+        .gruppe-blokk {
+            font-family: var(--mono); font-size: 0.6875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+            background: var(--blekk); color: var(--lys); padding: 0.3125rem 0.625rem; white-space: nowrap;
+        }
+        .gruppe-blokk.aksent { background: var(--aksent); }
+        .gruppe-strek { flex: 1; height: 1px; background: var(--ramme-farge); }
+        .gruppe-teller { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase; color: var(--dempet); white-space: nowrap; }
+
+        /* ── Rader i oversikten og papirkurven ── */
+        .møterad {
+            display: flex; align-items: center; gap: 0.75rem; width: 100%; padding: 0.6875rem 0.25rem;
+            border-bottom: 1px solid var(--linje); text-align: left; font-size: 0.9375rem;
+        }
+        button.møterad:hover { background: var(--hover); }
+        .møterad-merke { width: 0.625rem; height: 0.625rem; flex-shrink: 0; }
+        .møterad-tittel { flex: 1; min-width: 0; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .chip {
+            font-family: var(--mono); font-size: 0.65625rem; letter-spacing: .08em; text-transform: uppercase;
+            padding: 0.1875rem 0.4375rem; white-space: nowrap; flex-shrink: 0; border: 1px solid transparent;
+        }
+        .chip.svart { background: var(--blekk); color: var(--lys); }
+        .chip.kant { border-color: var(--ramme-farge); color: var(--dempet); }
+        .chip.blå { border-color: var(--blå); color: var(--blå); }
+        .chip.ok { background: var(--ok); color: var(--lys); }
+        .møterad .knapp { flex-shrink: 0; }
         @media (max-width: 600px) {
-            /* ── Admin: one panel at a time ── */
-            #detaljSection { display: none !important; }
-            #detaljSection.vis-mobil { display: block !important; }
-            #møteKort { display: block; }
-            #møteKort.skjult-mobil { display: none; }
-            #papirkurvToggleRad.skjult-mobil, #papirkurvKort.skjult-mobil { display: none !important; }
-
-            /* ── Timeplan: større touchmål ── */
-            .timeplan-slot { height: 32px; }
-            .timeplan-slot.hel-time { border-bottom: 2px solid var(--primær-mid); }
-            .timeplan-slot.stiplet { border-bottom: 1px dashed rgba(59,130,246,0.2); }
-            .timeplan-wrapper { height: 320px; }
-            .timeplan-tid { font-size: 12px; padding: 6px; width: 44px; min-width: 44px; }
-
-            /* ── Participant: mer luft ── */
-            .deltaker-container { padding: 0 4px; }
-
-            main { padding: 12px 8px 80px; }
+            .møterad { flex-wrap: wrap; row-gap: 0.375rem; }
+            .møterad-tittel { flex-basis: calc(100% - 1.5rem); white-space: normal; }
+            .møterad .chip:first-of-type { margin-left: 1.375rem; }
         }
+        .tom-melding { padding: 1.5rem 0.25rem; color: var(--dempet); }
+        .kun-smal { display: inline-flex; margin-top: 1.75rem; }
+        @media (min-width: 900px) { .kun-smal { display: none; } }
+
+        /* ── Knapper ── */
+        .knapp {
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
+            border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); color: var(--blekk);
+            padding: 0.625rem 1.125rem; font-weight: 700; font-size: 0.875rem; line-height: 1.2;
+            text-decoration: none; white-space: nowrap; transition: background .12s, border-color .12s;
+        }
+        .knapp:hover { background: var(--hover); }
+        .knapp.primær { background: var(--aksent); border-color: var(--aksent); color: var(--lys); }
+        .knapp.primær:hover { background: var(--aksent-mørk); border-color: var(--aksent-mørk); }
+        .knapp.fare { color: var(--fare); border-color: var(--fare); }
+        .knapp.fare:hover { background: var(--fare-lys); }
+        .knapp.liten { padding: 0.375rem 0.75rem; font-size: 0.8125rem; }
+        .knapp-gruppe { display: flex; gap: 0.625rem; flex-wrap: wrap; margin-top: 1.5rem; }
+        @media (max-width: 600px) { .knapp-gruppe .knapp { flex: 1; padding: 0.8125rem 0.75rem; } }
+
+        /* ── Skjema ── */
+        .skjema { max-width: 40rem; }
+        .felt { display: grid; gap: 0.375rem; margin-bottom: 1.375rem; }
+        .felt-navn, .felt > label {
+            font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase;
+            color: var(--dempet); font-weight: 500;
+        }
+        .hint { font-size: 0.8125rem; color: var(--dempet); }
+        input[type="text"], input[type="date"], textarea, select {
+            width: 100%; border: 1.5px solid var(--ramme-farge); border-radius: var(--hjorne); background: var(--papir-lys);
+            padding: 0.625rem 0.75rem; font-family: var(--font); font-size: 1rem; color: var(--blekk);
+        }
+        input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 2.75rem; }
+        select {
+            -webkit-appearance: none; appearance: none; min-height: 2.75rem; padding-right: 2.25rem;
+            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b6b74' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
+            background-repeat: no-repeat; background-position: right 0.75rem center;
+        }
+        input:focus, textarea:focus, select:focus { outline: none; border-color: var(--blekk); }
+        input::placeholder, textarea::placeholder { color: var(--plassholder); }
+        textarea { resize: vertical; min-height: 5rem; }
+        input[readonly] { color: var(--dempet); }
+        .to-felt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; max-width: 36rem; }
+
+        /* Hendelsestype: segmentert valg */
+        .type-toggle { display: inline-flex; border: var(--ramme); border-radius: var(--hjorne); overflow: hidden; background: var(--papir-lys); justify-self: start; }
+        .type-toggle button {
+            padding: 0.5625rem 0.9375rem; font-weight: 600; font-size: 0.875rem; color: var(--dempet);
+            display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem;
+        }
+        .type-toggle button + button { border-left: var(--ramme); }
+        .type-toggle button:hover:not(.aktiv) { background: var(--hover); color: var(--blekk); }
+        .type-toggle button.aktiv { background: var(--blekk); color: var(--lys); }
+        @media (max-width: 600px) { .type-toggle { display: flex; justify-self: stretch; } .type-toggle button { flex: 1; } }
+
+        /* ── Kalender: faste, små dagsruter (admin og deltaker) ── */
+        .mnd-rad { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem 1.75rem; }
+        .mnd-navn { font-family: var(--mono); font-size: 0.71875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 0.5rem; }
+        .mnd-nav { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.625rem; }
+        .mnd-nav .mnd-navn { margin: 0; min-width: 10rem; text-align: center; }
+        .dag-grid { display: grid; grid-template-columns: repeat(7, 2.25rem); gap: 0.25rem; }
+        .ukedag { font-family: var(--mono); font-size: 0.625rem; color: var(--dempet); text-align: center; letter-spacing: .04em; padding-bottom: 0.125rem; }
+        .dag {
+            height: 2.25rem; border-radius: var(--hjorne); display: grid; place-items: center; position: relative;
+            font-size: 0.8125rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--svak);
+            border: 1.5px solid transparent; user-select: none;
+        }
+        .dag.kand { background: var(--papir-lys); border-color: var(--ramme-farge); color: var(--blekk); cursor: pointer; }
+        .dag.kand:hover { border-color: var(--blekk); }
+        .dag.i-dag { box-shadow: inset 0 -3px 0 var(--blå); }
+        .dag.valgt { background: var(--aksent); border-color: var(--aksent); color: var(--lys); }
+        .dag.valgt:hover { background: var(--aksent-mørk); border-color: var(--aksent-mørk); }
+        .dag.valgt::after { content: ""; position: absolute; right: 3px; top: 3px; width: 5px; height: 5px; border-radius: 50%; background: var(--lys); }
+        @media (max-width: 600px) {
+            .dag-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.3125rem; }
+            .dag { height: 2.625rem; font-size: 0.875rem; }
+            .mnd-nav .mnd-navn { flex: 1; min-width: 0; }
+        }
+
+        /* ── Admin: timeplan for å legge inn tidspunkter (høydene regnes i px i JS) ── */
+        .timeplan-nav { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.625rem; max-width: 36rem; }
+        .timeplan-dato { flex: 1; font-family: var(--mono); font-size: 0.71875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; text-align: center; }
+        .timeplan-nav-knapp {
+            width: 2.125rem; height: 2.125rem; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys);
+            display: grid; place-items: center; color: var(--blekk); flex-shrink: 0;
+        }
+        .timeplan-nav-knapp:hover { background: var(--hover); }
+        .timeplan-wrapper {
+            height: 17.5rem; overflow-y: auto; border: var(--ramme); border-radius: var(--hjorne);
+            background: var(--papir-lys); scroll-behavior: smooth; max-width: 36rem;
+        }
+        .timeplan-grid { position: relative; overflow: hidden; }
+        .timeplan-slot { display: flex; align-items: flex-start; height: 18px; border-bottom: 1px solid var(--linje); cursor: pointer; position: relative; }
+        .timeplan-slot:last-child { border-bottom: none; }
+        .timeplan-slot:hover { background: var(--hover); }
+        .timeplan-slot.hel-time { border-bottom: 1px solid var(--ramme-farge); }
+        .timeplan-slot.stiplet { border-bottom: 1px dashed var(--linje); }
+        .timeplan-tid {
+            width: 3.25rem; min-width: 3.25rem; font-family: var(--mono); font-size: 0.625rem; color: var(--dempet);
+            padding: 2px 6px; border-right: 1px solid var(--linje); background: var(--papir); align-self: stretch;
+        }
+        .timeplan-innhold { flex: 1; position: relative; }
+        .timeplan-blokk {
+            position: absolute; left: 4px; right: 4px; background: var(--aksent); border-radius: 4px; z-index: 2;
+            display: flex; align-items: center; padding: 0 8px; font-family: var(--mono); font-size: 0.6875rem;
+            font-weight: 700; color: var(--lys); overflow: hidden; cursor: pointer;
+        }
+        .timeplan-blokk:hover { background: var(--aksent-mørk); }
+        @media (max-width: 600px) {
+            .timeplan-slot { height: 32px; }
+            .timeplan-wrapper { height: 20rem; }
+            .timeplan-tid { font-size: 0.6875rem; padding: 6px; }
+        }
+
+        /* ── Svartabell (admin og deltaker) ── */
+        .tabell-ramme { position: relative; }
+        .tabell-rulle { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); }
+        .tabell-ramme.kan-rulle::after {
+            content: ""; position: absolute; top: 1px; right: 1px; bottom: 1px; width: 3rem; pointer-events: none;
+            background: linear-gradient(to right, transparent, var(--papir-lys)); border-radius: 0 var(--hjorne) var(--hjorne) 0;
+        }
+        .svar-tabell { border-collapse: collapse; font-size: 0.8125rem; min-width: 100%; }
+        .svar-tabell th, .svar-tabell td { padding: 0.4375rem 0.5625rem; border-bottom: 1px solid var(--linje); text-align: center; white-space: nowrap; }
+        .svar-tabell tbody tr:last-child td { border-bottom: 0; }
+        .svar-tabell th {
+            font-family: var(--mono); font-size: 0.625rem; letter-spacing: .06em; text-transform: uppercase;
+            color: var(--dempet); font-weight: 500; vertical-align: bottom; line-height: 1.4;
+        }
+        .svar-tabell th.alle { background: var(--gul); color: var(--blekk); font-weight: 700; }
+        .svar-tabell th.flest { background: var(--aksent-lys); color: var(--blekk); }
+        .svar-tabell th:first-child, .svar-tabell td:first-child {
+            text-align: left; position: sticky; left: 0; background: var(--papir-lys); z-index: 1;
+        }
+        .svar-tabell td:first-child { font-weight: 700; }
+        .svar-tabell tr.deg td { background: var(--aksent-lys); }
+        .ja-merke { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 3px; background: var(--aksent); vertical-align: middle; }
+        .nei-merke { color: var(--svak); }
+        .slett-deltaker { color: var(--dempet); display: inline-flex; vertical-align: -2px; margin-right: 0.5rem; }
+        .slett-deltaker:hover { color: var(--fare); }
+
+        /* Beste dager */
+        .beste-liste { display: grid; gap: 0.375rem; max-width: 40rem; }
+        .beste-rad {
+            display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 0.625rem;
+            background: var(--papir-lys); border: 1px solid var(--linje); border-radius: var(--hjorne);
+        }
+        .beste-plass { font-family: var(--mono); font-size: 0.6875rem; color: var(--dempet); width: 1.25rem; flex-shrink: 0; }
+        .beste-tekst { flex: 1; min-width: 0; }
+        .beste-tekst b { font-weight: 600; }
+        .beste-hvem { display: block; font-size: 0.75rem; color: var(--dempet); }
+
+        /* Delingslenke */
+        .deling-boks { display: flex; gap: 0.5rem; flex-wrap: wrap; max-width: 40rem; }
+        .deling-boks input { flex: 1 1 16rem; font-family: var(--mono); font-size: 0.8125rem; }
+
+        /* ── Deltaker ── */
+        .deltaker-innhold { max-width: 60rem; margin: 0 auto; padding: 1.75rem 1rem 4.5rem; }
+        @media (min-width: 900px) { .deltaker-innhold { padding: 2.25rem 2.75rem 5rem; } }
+        .navnefelt { max-width: 22.5rem; margin-bottom: 1.75rem; }
+        input.navn-tatt { border-color: var(--fare); }
+        .lagret-tekst { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .06em; color: var(--ok); margin-top: 0.625rem; }
+        .forklaring { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--dempet); margin: 0.625rem 0 0; }
+        .forklaring span { display: inline-flex; align-items: center; gap: 0.375rem; }
+        .forklaring i { width: 0.75rem; height: 0.75rem; border-radius: 3px; display: inline-block; }
+
+        /* Tidspunkter for deltakere: én kolonne per dag (posisjonene regnes i px i JS) */
+        .slot-ramme { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); }
+        .slot-hode { display: flex; border-bottom: 1px solid var(--ramme-farge); background: var(--papir-lys); position: sticky; top: 0; z-index: 2; }
+        .slot-dag { flex: 1; text-align: center; font-family: var(--mono); font-size: 0.65625rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.4375rem 0.25rem 0.3125rem; line-height: 1.35; }
+        .slot-dag span { font-weight: 400; color: var(--dempet); }
+        .slot-time { position: absolute; right: 6px; font-family: var(--mono); font-size: 0.625rem; color: var(--dempet); transform: translateY(-50%); white-space: nowrap; }
+        .slot-kolonne { flex: 1; position: relative; border-left: 1px solid var(--linje); }
+        .slot-strek { position: absolute; left: 0; right: 0; border-top: 1px solid var(--linje); }
+        .slot {
+            position: absolute; left: 3px; right: 3px; border-radius: 4px; display: flex; align-items: center; justify-content: center;
+            font-family: var(--mono); font-size: 0.65625rem; font-weight: 700; text-align: center; cursor: pointer; user-select: none;
+            overflow: hidden; white-space: nowrap; background: var(--aksent-lys); border: 1.5px solid var(--aksent-mid); color: var(--blekk);
+        }
+        .slot:hover { border-color: var(--aksent); }
+        .slot.valgt { background: var(--aksent); border-color: var(--aksent); color: var(--lys); }
+        .slot.valgt:hover { background: var(--aksent-mørk); }
+
+        /* ── Modaler ── */
+        .modal { display: none; position: fixed; inset: 0; background: var(--overlay); z-index: 10000; align-items: center; justify-content: center; padding: 1rem; }
+        .modal-boks {
+            background: var(--papir-lys); border: var(--ramme); border-radius: var(--hjorne); box-shadow: var(--skygge-stor);
+            padding: 1.75rem 1.5rem 1.375rem; width: 100%; max-width: 21rem; display: grid; gap: 0.5rem;
+        }
+        .modal-tittel { font-weight: 850; font-size: 1.125rem; letter-spacing: -0.01em; line-height: 1.25; }
+        .modal-tekst { color: var(--dempet); font-size: 0.875rem; margin-bottom: 0.875rem; }
+        .modal-boks .knapp { justify-self: end; }
+
+        @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
     </style>
 </head>
 <body>
 
-    <!-- Login Overlay (skjules for deltakere og innloggede admins) -->
+    <!-- Innlogging (skjules for deltakere og innloggede admins) -->
     <div id="loginOverlay">
-
-        <div style="text-align:center;">
-            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:20px;color:var(--tekst);">Schedule</div>
-            <div style="font-family:'Nunito',sans-serif;font-size:13px;color:var(--tekst-sek);margin-top:4px;">Sign in to organize meetings</div>
-            <div class="app-version" style="font-family:'Nunito',sans-serif;font-size:11px;color:var(--primær-mid);margin-top:8px;">v2.25</div>
+        <div class="login-kort">
+            <div class="login-logo"><span class="logo-rute">S</span>Schedule</div>
+            <p class="login-tekst">Sign in to organize meetings.</p>
+            <button class="knapp primær" onclick="signIn()">
+                <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>
+                Sign in with Google
+            </button>
+            <div class="login-versjon app-version">v2.30</div>
         </div>
-        <button onclick="signIn()">
-            <svg width="18" height="18" viewBox="0 0 48 48"><path fill="#fff" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>
-            Sign in with Google
-        </button>
     </div>
 
-    <!-- Header (kun synlig for admin) -->
-    <header id="appHeader">
-        <div class="logo">Schedule <span class="app-version" style="font-size:11px;font-weight:400;color:var(--tekst-sek);margin-left:4px;">v2.25</span></div>
-
-        <div class="header-handlinger">
-            <div style="display:flex;gap:10px;align-items:center;">
-                <div>
-                    <div class="bruker-navn" id="brukerNavn"></div>
-                    <div class="bruker-rolle">Admin</div>
-                </div>
-                <button class="header-knapp" onclick="logout()" title="Logg ut" style="font-size:14px;">⏏</button>
-            </div>
+    <!-- Toppstripe (kun for admin) -->
+    <header id="appHeader" class="toppstripe">
+        <div class="logo"><span class="logo-rute">S</span><span>Schedule</span><span class="app-version">v2.30</span></div>
+        <div class="topp-hoyre">
+            <span class="bruker-navn" id="brukerNavn"></span>
+            <span class="avatar" id="brukerAvatar" aria-hidden="true"></span>
+            <button class="header-knapp" onclick="logout()" title="Sign out" aria-label="Sign out">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            </button>
         </div>
     </header>
 
-    <!-- Admin Panel -->
+    <!-- Admin: sidepanel + hovedfelt (hovedfeltet tegnes fra JS) -->
     <div id="adminPanel" class="panel">
-        <main>
-            <div class="admin-toprad">
-                <div class="kort-tittel">Your meetings</div>
-                <button class="legg-til-knapp" onclick="opprettNyttMøte()">+ New meeting</button>
-            </div>
-            <div class="admin-grid">
-                <div class="kort" id="møteKort">
-                    <div class="møte-liste" id="møteListe"></div>
-                </div>
-
-                <div id="papirkurvToggleRad" style="display:none;text-align:right;">
-                    <button id="papirkurvToggle" onclick="togglePapirkurv()" title="Trash" style="background:none;border:none;color:var(--tekst-sek);cursor:pointer;padding:4px 0;display:inline-flex;align-items:center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/></svg></button>
-                </div>
-                <div class="kort" id="papirkurvKort" style="display:none;">
-                    <div class="kort-header" style="display:flex;align-items:center;justify-content:space-between;">
-                        <div class="kort-tittel">Trash · auto-deletes after 30 days</div>
-                        <button onclick="togglePapirkurv()" class="header-knapp" style="width:28px;height:28px;font-size:13px;" title="Close">✕</button>
-                    </div>
-                    <div class="møte-liste" id="papirkurvListe"></div>
-                </div>
-
-                <div id="detaljSection">
-                    <div class="kort">
-                        <div class="kort-header">
-                            <div class="kort-tittel" id="detaljTitle"></div>
-                        </div>
-                        <div class="kort-innhold" id="detaljInnhold"></div>
-                    </div>
-                </div>
-            </div>
-        </main>
+        <div class="oppsett">
+            <aside id="sidepanel" aria-label="Meetings">
+                <div class="sp-gruppe">Your meetings</div>
+                <button class="sp-lenke" id="spAlle" onclick="visAlleMøter()">All meetings <span class="sp-tall" id="spAlleTall">00</span></button>
+                <button class="sp-lenke" id="spPapirkurv" onclick="visPapirkurvSide()" hidden>Trash <span class="sp-tall" id="spPapirkurvTall">00</span></button>
+                <div class="sp-skille"></div>
+                <div class="sp-gruppe">Open</div>
+                <div id="spMøter"></div>
+                <button class="sp-lenke sp-ny" onclick="opprettNyttMøte()">+ New meeting</button>
+            </aside>
+            <main class="hoved" id="adminHoved"></main>
+        </div>
     </div>
 
-    <!-- Participant Panel -->
+    <!-- Deltaker -->
     <div id="deltakerPanel" class="panel">
-        <main>
-            <div class="deltaker-container">
-                <!-- Møte-header vises alltid, tittel fylles inn fra JS -->
-                <div class="møte-header" id="møteHeader" style="margin-bottom:16px;">
-                    <div style="display:flex;justify-content:space-between;align-items:flex-start;">
-                        <div>
-                            <h2 id="deltakerMøteTitle" style="color:var(--primær);font-family:'Syne',sans-serif;font-weight:700;font-size:1.3em;margin-bottom:4px;"></h2>
-                            <p id="deltakerMøteBeskrivelse" style="color:var(--tekst-sek);font-size:0.95em;"></p>
-                        </div>
-                        <div style="font-family:'Nunito',sans-serif;font-size:12px;color:var(--tekst-sek);white-space:nowrap;margin-left:16px;margin-top:2px;">By Eirik Sørbø</div>
-                    </div>
+        <header class="toppstripe">
+            <div class="logo"><span class="logo-rute">S</span><span>Schedule</span></div>
+            <div class="topp-hoyre"><span class="arrangor">By Eirik Sørbø</span></div>
+        </header>
+        <main class="deltaker-innhold">
+            <div class="side-hode" id="møteHeader">
+                <div class="side-hode-tekst">
+                    <div class="side-dato" id="deltakerEyebrow"></div>
+                    <h1 class="side-tittel" id="deltakerMøteTitle"></h1>
+                    <p class="side-besk" id="deltakerMøteBeskrivelse"></p>
                 </div>
-
-                <!-- Navnefelt -->
-                <div class="kort" id="navneKort" style="margin-bottom:12px;">
-                    <div class="kort-innhold" style="padding:12px 16px;">
-                        <div style="flex:1;">
-                            <label style="margin-bottom:4px;">Your name</label>
-                            <input type="text" id="deltakerNavnInput" placeholder="Enter your name here..." oninput="oppdaterNavn(false)" onchange="oppdaterNavn(true)" onblur="oppdaterNavn(true)" style="padding:8px 12px;">
-                        </div>
-                    </div>
-                </div>
-
-                <div id="deltakerTimesContainer"></div>
             </div>
+            <div class="felt navnefelt" id="navneKort">
+                <label for="deltakerNavnInput">Your name</label>
+                <input type="text" id="deltakerNavnInput" placeholder="Enter your name" autocomplete="name" oninput="oppdaterNavn(false)" onchange="oppdaterNavn(true)" onblur="oppdaterNavn(true)">
+            </div>
+            <div id="deltakerTimesContainer"></div>
         </main>
     </div>
 
-    <!-- Thank you modal -->
-    <div id="thankYouModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:10000;align-items:center;justify-content:center;">
-        <div style="background:white;border-radius:16px;padding:40px 32px;text-align:center;max-width:320px;width:90%;box-shadow:0 8px 40px rgba(0,0,0,0.22);">
-            <div id="thankYouModalTitle" style="font-family:'Syne',sans-serif;font-weight:800;font-size:20px;color:var(--tekst);margin-bottom:8px;">Thank you for your answers!</div>
-            <div id="thankYouModalBody" style="font-size:14px;color:var(--tekst-sek);margin-bottom:28px;">Your responses have been saved.</div>
-            <button onclick="document.getElementById('thankYouModal').style.display='none'" style="background:var(--primær);color:white;border:none;border-radius:var(--rs);padding:12px 32px;font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;transition:background 0.15s;" onmouseover="this.style.background='var(--primær-mørk)'" onmouseout="this.style.background='var(--primær)'">Close</button>
+    <!-- Takk-modal -->
+    <div id="thankYouModal" class="modal">
+        <div class="modal-boks" role="dialog" aria-modal="true" aria-labelledby="thankYouModalTitle">
+            <div class="modal-tittel" id="thankYouModalTitle">Thank you for your answers!</div>
+            <div class="modal-tekst" id="thankYouModalBody">Your responses have been saved.</div>
+            <button class="knapp primær" onclick="document.getElementById('thankYouModal').style.display='none'">Close</button>
         </div>
     </div>
 
@@ -664,7 +497,7 @@
         const db   = getFirestore(app);
 
         // ── Versjon (én kilde — skrives inn i begge badges) ──
-        const APP_VERSION = 'v2.29';
+        const APP_VERSION = 'v2.30';
         document.querySelectorAll('.app-version').forEach(el => el.textContent = APP_VERSION);
 
         // ── Papirkurv: myk sletting, permanent etter 30 dager ──
@@ -798,6 +631,9 @@
                 document.getElementById('appHeader').style.display = 'flex';
                 document.getElementById('adminPanel').classList.add('aktiv');
                 document.getElementById('brukerNavn').textContent = bruker.displayName || bruker.email;
+                const visningsnavn = bruker.displayName || bruker.email || '';
+                document.getElementById('brukerAvatar').textContent = visningsnavn
+                    .split(/[\s@.]+/).filter(Boolean).slice(0, 2).map(x => x[0].toUpperCase()).join('');
 
                 // Unsubscribe gammel lytter hvis den finnes
                 if (unsubscribeMøter) unsubscribeMøter();
@@ -826,19 +662,10 @@
                     renderMøteListe();
                     // Tøm papirkurven for alt eldre enn 30 dager (én gang per økt)
                     if (!purgeKjørt) { purgeKjørt = true; autoPurgePapirkurv(); }
-                    // Oppdater åpent møte live hvis det er i visning (ikke redigering)
-                    if (currentMøteId && !currentMøteId.startsWith('ny_') && !redigeringsModus) {
+                    // Oppdater åpent møte live hvis det er i visning (ikke redigering).
+                    // Ellers står oversikten, som renderMøteListe() allerede har tegnet.
+                    if (adminVisning === 'møte' && currentMøteId && !currentMøteId.startsWith('ny_') && !redigeringsModus) {
                         renderMøteDetaljer(currentMøteId);
-                    } else if (!currentMøteId) {
-                        // Vis nyeste (ikke-slettede) møte som default
-                        const ids = Object.keys(møter).filter(id => !id.startsWith('ny_') && !møter[id].slettetTid);
-                        if (ids.length > 0) {
-                            const nyesteId = ids.sort((a, b) => Number(b) - Number(a))[0];
-                            currentMøteId = nyesteId;
-                            renderMøteListe();
-                            renderMøteDetaljer(nyesteId);
-                            if (erMobil()) visMobilDetalj();
-                        }
                     }
                 });
             } else {
@@ -850,78 +677,140 @@
                 document.getElementById('appHeader').style.display = 'none';
                 document.getElementById('adminPanel').classList.remove('aktiv');
                 møter = {};
+                currentMøteId = null; redigeringsModus = false; adminVisning = 'liste';
             }
         });
 
-        // ── Admin: Møteliste ──
-        function renderMøteListe() {
-            renderPapirkurv();
-            const liste = document.getElementById('møteListe');
-            const ids = Object.keys(møter).filter(id => !id.startsWith('ny_') && !møter[id].slettetTid);
+        // ── Admin: hjelpere ──
+        // Hovedfeltet viser én ting om gangen: oversikten over møtene, ett møte
+        // (svar eller skjema) eller papirkurven. Sidepanelet tegnes alltid.
+        let adminVisning = 'liste';      // 'liste' | 'møte' | 'papirkurv'
+        let redigeringsKopi = null;      // møtet slik det var før redigering, for Avbryt
+        const pad2 = n => String(n).padStart(2, '0');
+        const escAttr = v => esc(v ?? '').replace(/"/g, '&quot;');
+        const aktiveIds = () => Object.keys(møter)
+            .filter(id => !id.startsWith('ny_') && !møter[id].slettetTid)
+            .sort((a, b) => Number(b) - Number(a));
+        const prikkFarge = m => m.heldagshendelse ? 'var(--aksent)' : 'var(--blå)';
+        const enhet = (m, n) => m.heldagshendelse ? (n === 1 ? 'day' : 'days') : (n === 1 ? 'slot' : 'slots');
+        const svarOrd = n => n === 1 ? 'reply' : 'replies';
+        const klokke = d => d.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit', hour12: false });
 
-            if (ids.length === 0) {
-                liste.innerHTML = '<div class="tom-melding">No meetings yet</div>';
-                if (!currentMøteId?.startsWith('ny_')) {
-                    document.getElementById('detaljSection').classList.remove('vis');
-                }
-                return;
+        // Kort tekst for ett valg: «Tue 8 Dec» eller «Wed 2 Dec 10:00»
+        function valgTekst(møte, t) {
+            if (møte.heldagshendelse) {
+                return new Date(t + 'T00:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
             }
+            const d = new Date(t);
+            return d.toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' }) + ' ' + klokke(d);
+        }
 
-            liste.innerHTML = ids.map(id => {
+        // Valgene rangert etter hvor mange som kan, med hvem som ikke kan
+        function rangerValg(møte, stemmer) {
+            const deltakere = Object.keys(stemmer);
+            return (møte.tider || []).filter(t => t).map(t => ({
+                t,
+                ja: deltakere.filter(n => stemmer[n]?.[t] === 'ja').length,
+                ikke: deltakere.filter(n => stemmer[n]?.[t] !== 'ja'),
+            })).sort((a, b) => b.ja - a.ja || a.t.localeCompare(b.t));
+        }
+
+        // ── Admin: sidepanel ──
+        function renderSidepanel() {
+            const ids = aktiveIds();
+            const slettet = Object.entries(møter).filter(([id, m]) => !id.startsWith('ny_') && m.slettetTid).length;
+            document.getElementById('spAlleTall').textContent = pad2(ids.length);
+            document.getElementById('spAlle').classList.toggle('aktiv', adminVisning === 'liste');
+            const spP = document.getElementById('spPapirkurv');
+            spP.hidden = slettet === 0 && adminVisning !== 'papirkurv';
+            spP.classList.toggle('aktiv', adminVisning === 'papirkurv');
+            document.getElementById('spPapirkurvTall').textContent = pad2(slettet);
+            document.getElementById('spMøter').innerHTML = ids.map(id => {
                 const m = møter[id];
-                const aktiv = currentMøteId === id ? 'aktiv' : '';
                 const antall = (stemmerDocs[id] || []).length;
-                return `<div class="møte-item ${aktiv}" onclick="velgMøte('${id}')">
-                    <div class="møte-tittel">${esc(m.tittel)}</div>
-                    <div class="møte-meta">${m.tider.length} ${m.heldagshendelse ? 'dager' : 'tider'} · ${antall} participant(s)</div>
-                </div>`;
+                const aktiv = adminVisning === 'møte' && currentMøteId === id ? ' aktiv' : '';
+                return `<button class="sp-lenke sp-møte${aktiv}" onclick="velgMøte('${id}')">
+                    <span class="sp-prikk" style="background:${prikkFarge(m)}"></span>
+                    <span class="sp-møte-tekst"><span class="sp-møte-navn">${esc(m.tittel || '(untitled)')}</span>
+                    <span class="sp-møte-meta">${m.tider.length} ${enhet(m, m.tider.length)} · ${antall} ${svarOrd(antall)}</span></span>
+                </button>`;
             }).join('');
         }
 
-        // ── Admin: Papirkurv ──
+        // ── Admin: tegnes på nytt når møter eller svar endres ──
+        function renderMøteListe() {
+            renderSidepanel();
+            if (adminVisning === 'liste') renderOversikt();
+            else if (adminVisning === 'papirkurv') renderPapirkurv();
+        }
+
+        // ── Admin: oversikten over alle møtene ──
+        function renderOversikt() {
+            const ids = aktiveIds();
+            const totalt = ids.reduce((sum, id) => sum + (stemmerDocs[id] || []).length, 0);
+            const iDag = new Date().toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' });
+            // Sidepanelet er skjult på smale skjermer, så papirkurven trenger en egen vei inn der
+            const slettet = Object.entries(møter).filter(([id, m]) => !id.startsWith('ny_') && m.slettetTid).length;
+            const papirkurvLenke = slettet ? `<button class="tilbake kun-smal" onclick="visPapirkurvSide()">Trash / ${pad2(slettet)} →</button>` : '';
+            const rader = ids.map(id => {
+                const m = møter[id];
+                const stemmer = stemmerFor(id);
+                const antall = Object.keys(stemmer).length;
+                const beste = rangerValg(m, stemmer)[0];
+                let besteChip = '<span class="chip kant">No replies yet</span>';
+                if (antall && beste && beste.ja === antall) besteChip = `<span class="chip ok">All: ${valgTekst(m, beste.t)}</span>`;
+                else if (antall && beste && beste.ja > 0) besteChip = `<span class="chip blå">Best: ${valgTekst(m, beste.t)} · ${beste.ja}/${antall}</span>`;
+                else if (antall) besteChip = '<span class="chip kant">No overlap yet</span>';
+                return `<button class="møterad" onclick="velgMøte('${id}')">
+                    <span class="møterad-merke" style="background:${prikkFarge(m)}"></span>
+                    <span class="møterad-tittel">${esc(m.tittel || '(untitled)')}</span>
+                    <span class="chip ${m.heldagshendelse ? 'svart' : 'kant'}">${m.heldagshendelse ? 'All-day' : 'Slots'}</span>
+                    <span class="chip kant">${antall} ${svarOrd(antall)}</span>
+                    ${besteChip}
+                </button>`;
+            }).join('');
+            document.getElementById('adminHoved').innerHTML = `
+                <div class="side-hode">
+                    <div class="side-hode-tekst">
+                        <div class="side-dato">${esc(iDag)} / ${pad2(totalt)} ${svarOrd(totalt)}</div>
+                        <h1 class="side-tittel">Meetings</h1>
+                    </div>
+                    <div class="side-handlinger"><button class="knapp primær" onclick="opprettNyttMøte()">+ New meeting</button></div>
+                </div>
+                ${ids.length
+                    ? `<div class="gruppe"><span class="gruppe-blokk">Open</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(ids.length)} ${ids.length === 1 ? 'meeting' : 'meetings'}</span></div>${rader}`
+                    : '<p class="tom-melding">No meetings yet. Create one with New meeting.</p>'}
+                ${papirkurvLenke}`;
+        }
+
+        // ── Admin: papirkurven ──
         function renderPapirkurv() {
             const trashed = Object.entries(møter)
                 .filter(([id, m]) => !id.startsWith('ny_') && m.slettetTid)
                 .sort((a, b) => b[1].slettetTid - a[1].slettetTid);
-
-            const toggleRad = document.getElementById('papirkurvToggleRad');
-            const kort      = document.getElementById('papirkurvKort');
-            const antallEl  = document.getElementById('papirkurvAntall');
-            if (antallEl) antallEl.textContent = trashed.length;
-
-            if (!trashed.length) {
-                visPapirkurv = false;
-                if (toggleRad) toggleRad.style.display = 'none';
-                if (kort) kort.style.display = 'none';
-                return;
-            }
-            if (toggleRad) toggleRad.style.display = '';
-            if (kort) kort.style.display = visPapirkurv ? '' : 'none';
-            if (!visPapirkurv) return;
-
-            const liste = document.getElementById('papirkurvListe');
-            if (!liste) return;
-            liste.innerHTML = trashed.map(([id, m]) => {
+            const rader = trashed.map(([id, m]) => {
                 const dagerSiden = Math.floor((Date.now() - m.slettetTid) / 86400000);
                 const dagerIgjen = Math.max(0, PAPIRKURV_DAGER - dagerSiden);
-                const slettetTekst = dagerSiden <= 0 ? 'today' : dagerSiden + ' day(s) ago';
-                return `<div class="møte-item" style="cursor:default;flex-direction:column;align-items:stretch;gap:8px;min-width:220px;">
-                    <div>
-                        <div class="møte-tittel">${esc(m.tittel || '(untitled)')}</div>
-                        <div class="møte-meta">Deleted ${slettetTekst} · ${dagerIgjen} day(s) left</div>
-                    </div>
-                    <div style="display:flex;gap:6px;">
-                        <button class="btn-sekundær" style="flex:1;padding:6px 10px;font-size:12px;" onclick="gjenopprettMøte('${id}')">Restore</button>
-                        <button class="btn-fare" style="flex:1;padding:6px 10px;font-size:12px;" onclick="slettMøtePermanent('${id}')">Delete now</button>
-                    </div>
+                const slettetTekst = dagerSiden <= 0 ? 'Deleted today' : `Deleted ${dagerSiden} ${dagerSiden === 1 ? 'day' : 'days'} ago`;
+                return `<div class="møterad">
+                    <span class="møterad-merke" style="background:var(--svak)"></span>
+                    <span class="møterad-tittel">${esc(m.tittel || '(untitled)')}</span>
+                    <span class="chip kant">${slettetTekst}</span>
+                    <span class="chip kant">${dagerIgjen} ${dagerIgjen === 1 ? 'day' : 'days'} left</span>
+                    <button class="knapp liten" onclick="gjenopprettMøte('${id}')">Restore</button>
+                    <button class="knapp liten fare" onclick="slettMøtePermanent('${id}')">Delete now</button>
                 </div>`;
             }).join('');
+            document.getElementById('adminHoved').innerHTML = `
+                <button class="tilbake" onclick="visAlleMøter()">← All meetings</button>
+                <div class="side-hode"><div class="side-hode-tekst">
+                    <div class="side-dato">Deleted meetings / removed for good after ${PAPIRKURV_DAGER} days</div>
+                    <h1 class="side-tittel">Trash</h1>
+                </div></div>
+                ${trashed.length
+                    ? `<div class="gruppe"><span class="gruppe-blokk">Deleted</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(trashed.length)}</span></div>${rader}`
+                    : '<p class="tom-melding">Trash is empty.</p>'}`;
         }
-
-        window.togglePapirkurv = () => {
-            visPapirkurv = !visPapirkurv;
-            renderPapirkurv();
-        };
 
         // Slett stemmer-subkolleksjonen først (Firestore sletter den ikke automatisk), så møtet
         async function slettMøteHelt(id) {
@@ -945,186 +834,161 @@
 
         const erMobil = () => window.innerWidth <= 600;
 
-        window.velgMøte = id => {
-            currentMøteId = id;
+        const tilToppen = () => window.scrollTo({ top: 0 });
+
+        // Forlat skjemaet uten å lagre: forkast et nytt utkast, og sett et møte
+        // som var under redigering tilbake til slik det var.
+        function forkastUtkast() {
+            if (currentMøteId?.startsWith('ny_')) delete møter[currentMøteId];
+            else if (redigeringsModus && redigeringsKopi && currentMøteId) møter[currentMøteId] = redigeringsKopi;
+            redigeringsKopi = null;
             redigeringsModus = false;
-            renderMøteListe();
+        }
+
+        window.velgMøte = id => {
+            forkastUtkast();
+            currentMøteId = id;
+            adminVisning = 'møte';
+            renderSidepanel();
             renderMøteDetaljer(id);
-            if (erMobil()) visMobilDetalj();
+            tilToppen();
         };
 
-        function visMobilDetalj() {
-            document.getElementById('møteKort').classList.add('skjult-mobil');
-            document.getElementById('papirkurvToggleRad')?.classList.add('skjult-mobil');
-            document.getElementById('papirkurvKort')?.classList.add('skjult-mobil');
-            document.getElementById('detaljSection').classList.add('vis-mobil');
-        }
-
-        function visMobilListe() {
-            document.getElementById('møteKort').classList.remove('skjult-mobil');
-            document.getElementById('papirkurvToggleRad')?.classList.remove('skjult-mobil');
-            document.getElementById('papirkurvKort')?.classList.remove('skjult-mobil');
-            document.getElementById('detaljSection').classList.remove('vis-mobil');
-        }
-
-        window.mobilTilbake = () => {
+        window.visAlleMøter = () => {
+            forkastUtkast();
             currentMøteId = null;
-            redigeringsModus = false;
-            document.getElementById('detaljSection').classList.remove('vis');
+            adminVisning = 'liste';
             renderMøteListe();
-            visMobilListe();
+            tilToppen();
+        };
+
+        window.visPapirkurvSide = () => {
+            forkastUtkast();
+            currentMøteId = null;
+            adminVisning = 'papirkurv';
+            renderMøteListe();
+            tilToppen();
         };
 
         // ── Admin: Nytt møte ──
         window.opprettNyttMøte = () => {
+            forkastUtkast();
             currentMøteId = 'ny_' + Date.now();
             redigeringsModus = true;
+            adminVisning = 'møte';
             møter[currentMøteId] = { tittel: '', beskrivelse: '', varighet: 60, tider: [''] };
-            renderMøteListe();
+            renderSidepanel();
             visSkjema(currentMøteId);
-            if (erMobil()) visMobilDetalj();
+            tilToppen();
         };
+
+        // ── Svartabell: deltakere i rader, valg i kolonner (admin og deltaker) ──
+        // opts.slett = slett-knapp per deltaker (admin); opts.meg = navnet som markeres (deltaker)
+        function svarTabell(møteId, møte, stemmer, opts = {}) {
+            const deltakere = Object.keys(stemmer);
+            const antall = deltakere.length;
+            const valg = møte.heldagshendelse ? [...møte.tider] : [...møte.tider].sort();
+            const jaPer = {};
+            valg.forEach(t => { jaPer[t] = deltakere.filter(n => stemmer[n]?.[t] === 'ja').length; });
+            const maks = Math.max(0, ...Object.values(jaPer));
+            let h = '<div class="tabell-ramme"><div class="tabell-rulle"><table class="svar-tabell"><thead><tr><th>Participant</th>';
+            valg.forEach(t => {
+                const klasse = antall && jaPer[t] === antall ? 'alle' : (maks > 0 && jaPer[t] === maks ? 'flest' : '');
+                let etikett;
+                if (møte.heldagshendelse) {
+                    const d = new Date(t + 'T00:00:00');
+                    etikett = `${d.toLocaleDateString('en-GB', { weekday: 'short' })}<br>${d.getDate()}.${d.getMonth() + 1}`;
+                } else {
+                    const a = new Date(t), b = new Date(a.getTime() + (møte.varighet || 60) * 60000);
+                    etikett = `${a.toLocaleDateString('en-GB', { weekday: 'short' })} ${a.getDate()}.${a.getMonth() + 1}<br>${klokke(a)}–${klokke(b)}`;
+                }
+                h += `<th class="${klasse}">${etikett}</th>`;
+            });
+            h += '</tr></thead><tbody>';
+            deltakere.forEach(navn => {
+                const navnEsc = encodeURIComponent(navn).replace(/'/g, '%27');
+                const slett = opts.slett
+                    ? `<button class="slett-deltaker" onclick="slettDeltaker('${møteId}','${navnEsc}')" title="Delete participant" aria-label="Delete ${escAttr(navn)}"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6"/><path d="M14 11v6"/><path d="M9 6V4h6v2"/></svg></button>`
+                    : '';
+                const deg = !!opts.meg && navn === opts.meg;
+                h += `<tr class="${deg ? 'deg' : ''}"><td>${slett}${esc(navn)}${deg ? ' (you)' : ''}</td>`;
+                valg.forEach(t => {
+                    h += stemmer[navn]?.[t] === 'ja'
+                        ? '<td><span class="ja-merke" role="img" aria-label="Yes"></span></td>'
+                        : '<td><span class="nei-merke" role="img" aria-label="No">·</span></td>';
+                });
+                h += '</tr>';
+            });
+            return h + '</tbody></table></div></div>';
+        }
+
+        // Svak kant til høyre når tabellen kan rulles sidelengs
+        function merkRulling(rot) {
+            rot.querySelectorAll('.tabell-ramme').forEach(r => {
+                const rull = r.querySelector('.tabell-rulle');
+                if (!rull || rull.scrollWidth <= rull.clientWidth + 1) return;
+                const oppdater = () => r.classList.toggle('kan-rulle', rull.scrollLeft + rull.clientWidth < rull.scrollWidth - 4);
+                oppdater();
+                rull.addEventListener('scroll', oppdater, { passive: true });
+            });
+        }
+
+        // De beste valgene: de som passer for alle, ellers de med flest ja
+        function besteListe(møte, stemmer) {
+            const antall = Object.keys(stemmer).length;
+            if (!antall) return '<p class="tom-melding">No responses yet.</p>';
+            const rangert = rangerValg(møte, stemmer);
+            const maks = rangert[0]?.ja || 0;
+            if (!maks) return '<p class="tom-melding">Nobody has picked an option yet.</p>';
+            const toppen = rangert.filter(r => r.ja === maks);
+            const rader = toppen.slice(0, 5).map((r, i) => {
+                const chip = r.ja === antall ? '<span class="chip svart">Everyone</span>' : `<span class="chip kant">${r.ja} of ${antall}</span>`;
+                const hvem = r.ikke.length ? `<span class="beste-hvem">${esc(r.ikke.join(', '))} can't</span>` : '';
+                let tekst = valgTekst(møte, r.t);
+                if (!møte.heldagshendelse) tekst += '–' + klokke(new Date(new Date(r.t).getTime() + (møte.varighet || 60) * 60000));
+                return `<div class="beste-rad"><span class="beste-plass">${pad2(i + 1)}</span><span class="beste-tekst"><b>${tekst}</b>${hvem}</span>${chip}</div>`;
+            }).join('');
+            const flere = toppen.length > 5 ? `<p class="hint" style="margin-top:.5rem">And ${toppen.length - 5} more with the same score.</p>` : '';
+            return `<div class="beste-liste">${rader}</div>${flere}`;
+        }
 
         // ── Admin: Vis møtedetaljer (lesemodus) ──
         function renderMøteDetaljer(møteId) {
+            if (adminVisning !== 'møte') return;
             const møte = møter[møteId];
-            if (!møte) return;
-
-            document.getElementById('detaljTitle').textContent = møte.tittel;
-            document.getElementById('detaljSection').classList.add('vis');
+            if (!møte) { visAlleMøter(); return; }
 
             const link = window.location.origin + window.location.pathname + '?møte=' + møteId;
-
             const stemmer = stemmerFor(møteId);
-            const deltakere = Object.keys(stemmer);
-            const antallParticipante = deltakere.length;
-            const visResponses = deltakere.length > 0;
+            const antall = Object.keys(stemmer).length;
+            const n = møte.tider.length;
+            const type = møte.heldagshendelse ? 'All-day event' : 'Time slots / ' + varighetTekst(møte.varighet);
 
-            // Count only external respondents (excluding organizer)
-            const jaPerTid = {};
-            møte.tider.forEach(tid => {
-                jaPerTid[tid] = deltakere.filter(n => stemmer[n]?.[tid] === 'ja').length;
-            });
-            const maxJa = Math.max(...Object.values(jaPerTid), 0);
-            const alleAvailableTimes = møte.tider.filter(t => jaPerTid[t] === antallParticipante && antallParticipante > 0);
-
-            function tidFarge(tid) {
-                if (!visResponses) return 'var(--primær-lys)';
-                const ja = jaPerTid[tid] || 0;
-                if (ja === antallParticipante) return '#d1fae5';
-                if (ja === maxJa && ja > 0) return '#fef3c7';
-                return 'var(--primær-lys)';
-            }
-
-            // Analysetekst
-            let analyseTekst = '';
-            if (!visResponses) {
-                analyseTekst = '<p style="color:var(--tekst-sek);font-size:0.9em;margin-bottom:8px;">No responses yet.</p>';
-            } else if (alleAvailableTimes.length > 0) {
-                const tidTexts = alleAvailableTimes.map(t => {
-                    if (møte.heldagshendelse) {
-                        return new Date(t + 'T00:00:00').toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' });
-                    }
-                    const s = new Date(t), e = new Date(s.getTime() + (møte.varighet||60)*60000);
-                    const fmt = d => d.toLocaleString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false});
-                    return s.toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short'}) + ' ' + fmt(s) + '–' + fmt(e);
-                }).join(', ');
-                analyseTekst = `<div style="background:#d1fae5;border:1px solid #6ee7b7;border-radius:var(--rs);padding:10px 14px;margin-bottom:12px;font-size:0.9em;"><strong>Everyone available:</strong><br>${tidTexts.split(', ').join('<br>')}</div>`;
-            } else if (maxJa > 0) {
-                const besteTimes = møte.tider.filter(t => jaPerTid[t] === maxJa);
-                const besteTekster = besteTimes.map(t => {
-                    const ikkeAvailableDenne = deltakere.filter(n => stemmer[n]?.[t] !== 'ja');
-                    const parentes = ikkeAvailableDenne.length ? ` (${ikkeAvailableDenne.join(', ')} can't)` : '';
-                    if (møte.heldagshendelse) {
-                        return new Date(t + 'T00:00:00').toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' }) + parentes;
-                    }
-                    const s = new Date(t), e = new Date(s.getTime() + (møte.varighet||60)*60000);
-                    const fmt = d => d.toLocaleString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false});
-                    return s.toLocaleString('en-GB',{weekday:'short',day:'numeric',month:'short'}) + ' ' + fmt(s) + '–' + fmt(e) + parentes;
-                }).join('<br>');
-                analyseTekst = `<div style="background:#fef3c7;border:1px solid #fbbf24;border-radius:var(--rs);padding:10px 14px;margin-bottom:12px;font-size:0.9em;"><strong>Most can (${maxJa}/${antallParticipante}):</strong><br>${besteTekster}</div>`;
-            }
-
-            // Tabell
-            let tabell = '';
-            if (!visResponses) {
-                tabell = '<p style="color:var(--tekst-sek);margin-top:8px;">No responses yet.</p>';
-            } else {
-                tabell = analyseTekst + '<div style="overflow-x:auto;">';
-
-                if (møte.heldagshendelse) {
-                    // Heldagshendelse: én tabell, én kolonne per dag
-                    tabell += '<table class="resultater-tabell" style="margin-top:0;margin-bottom:12px;"><thead><tr><th style="min-width:80px;">Participant</th>';
-                    møte.tider.forEach(tid => {
-                        const dato = new Date(tid + 'T00:00:00').toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' });
-                        tabell += `<th style="text-align:center;background:${tidFarge(tid)};padding:6px 8px;font-size:12px;">${dato}</th>`;
-                    });
-                    tabell += '</tr></thead><tbody>';
-                    deltakere.forEach(navn => {
-                        const navnEsc = encodeURIComponent(navn).replace(/'/g, '%27');
-                        tabell += `<tr><td style="white-space:nowrap;"><div style="display:flex;align-items:center;gap:8px;"><button onclick="slettDeltaker('${møteId}','${navnEsc}')" title="Delete participant" style="background:none;border:none;cursor:pointer;color:#f87171;padding:0;line-height:1;flex-shrink:0;display:flex;align-items:center;" onmouseover="this.style.color='#dc2626'" onmouseout="this.style.color='#f87171'"><svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='3 6 5 6 21 6'/><path d='M19 6l-1 14H6L5 6'/><path d='M10 11v6'/><path d='M14 11v6'/><path d='M9 6V4h6v2'/></svg></button><strong>${esc(navn)}</strong></div></td>`;
-                        møte.tider.forEach(tid => {
-                            const v = stemmer[navn]?.[tid] || '–';
-                            tabell += `<td style="text-align:center;background:${tidFarge(tid)};padding:6px 8px;" class="${v==='ja'?'stemme-ja':''}">​${v==='ja'?'✓':'<span style="color:#f87171;">✗</span>'}</td>`;
-                        });
-                        tabell += '</tr>';
-                    });
-                    tabell += '</tbody></table>';
-                } else {
-                    // Tidspunkter: flat table, one column per slot (same as user UI)
-                    const sortedTider = [...møte.tider].sort();
-                    const fmtTime = t => new Date(t).toLocaleString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false});
-                    const fmtEnd  = t => fmtTime(new Date(t).getTime() + (møte.varighet||60)*60000);
-                    tabell += '<table class="resultater-tabell" style="margin-top:0;"><thead><tr><th style="min-width:80px;white-space:nowrap;">Participant</th>';
-                    sortedTider.forEach(tid => {
-                        const dateLabel = new Date(tid).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
-                        tabell += `<th style="text-align:center;background:${tidFarge(tid)};padding:4px 8px;white-space:nowrap;font-size:11px;">
-                            <div style="font-weight:400;opacity:0.75;">${dateLabel}</div>
-                            <div>${fmtTime(tid)}</div>
-                            <div style="font-weight:400;font-size:10px;opacity:0.7;">–${fmtEnd(tid)}</div>
-                        </th>`;
-                    });
-                    tabell += '</tr></thead><tbody>';
-                    deltakere.forEach(navn => {
-                        const navnEsc = encodeURIComponent(navn).replace(/'/g, '%27');
-                        tabell += `<tr><td style="white-space:nowrap;"><div style="display:flex;align-items:center;gap:8px;"><button onclick="slettDeltaker('${møteId}','${navnEsc}')" title="Delete participant" style="background:none;border:none;cursor:pointer;color:#f87171;padding:0;line-height:1;flex-shrink:0;display:flex;align-items:center;" onmouseover="this.style.color='#dc2626'" onmouseout="this.style.color='#f87171'"><svg xmlns='http://www.w3.org/2000/svg' width='14' height='14' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><polyline points='3 6 5 6 21 6'/><path d='M19 6l-1 14H6L5 6'/><path d='M10 11v6'/><path d='M14 11v6'/><path d='M9 6V4h6v2'/></svg></button><strong>${esc(navn)}</strong></div></td>`;
-                        sortedTider.forEach(tid => {
-                            const v = stemmer[navn]?.[tid] || null;
-                            tabell += `<td style="text-align:center;background:${tidFarge(tid)};padding:6px 8px;" class="${v==='ja'?'stemme-ja':''}">​${v==='ja'?'✓':'<span style="color:#f87171;">✗</span>'}</td>`;
-                        });
-                        tabell += '</tr>';
-                    });
-                    tabell += '</tbody></table>';
-                }
-
-                tabell += '</div>';
-
-
-            }
-
-            document.getElementById('detaljInnhold').innerHTML = `
-                <button class="mobil-tilbake" onclick="mobilTilbake()">← Back</button>
-                <div class="form-gruppe">
-                    <label>Responses</label>
-                    ${tabell}
-                </div>
-                <div class="form-gruppe">
-                    <label>Meeting link</label>
-                    <div class="deling-boks">
-                        <input type="text" value="${link}" readonly>
-                        <button class="btn-primær" onclick="kopierLink('${link}')">Copy</button>
-                        <a href="${link}" target="_blank" rel="noopener" class="btn-primær" style="text-decoration:none;display:inline-flex;align-items:center;padding:10px 16px;border-radius:var(--rs);font-size:0.95em;font-weight:600;font-family:'Syne',sans-serif;cursor:pointer;">Open</a>
+            const hoved = document.getElementById('adminHoved');
+            hoved.innerHTML = `
+                <button class="tilbake" onclick="visAlleMøter()">← All meetings</button>
+                <div class="side-hode">
+                    <div class="side-hode-tekst">
+                        <div class="side-dato">${type} / ${pad2(n)} ${enhet(møte, n)} / ${pad2(antall)} ${svarOrd(antall)}</div>
+                        <h1 class="side-tittel">${esc(møte.tittel)}</h1>
+                        <p class="side-besk">${esc(møte.beskrivelse || '')}</p>
+                    </div>
+                    <div class="side-handlinger">
+                        <button class="knapp" onclick="redigerMøte('${møteId}')">Edit</button>
+                        <button class="knapp fare" onclick="slettMøte('${møteId}')">Delete</button>
                     </div>
                 </div>
-                ${møte.heldagshendelse ? '' : `
-                <div class="form-gruppe">
-                    <label>Duration</label>
-                    <div style="padding:8px;background:var(--primær-lys);border-radius:6px;">${varighetTekst(møte.varighet)}</div>
-                </div>`}
-                <div class="knapp-gruppe">
-                    <button class="btn-sekundær" onclick="redigerMøte('${møteId}')">Edit</button>
-                    <button class="btn-fare" onclick="slettMøte('${møteId}')">Delete</button>
+                <div class="gruppe"><span class="gruppe-blokk aksent">Best so far</span><span class="gruppe-strek"></span></div>
+                ${besteListe(møte, stemmer)}
+                ${antall ? `<div class="gruppe"><span class="gruppe-blokk">Responses</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(antall)} ${svarOrd(antall)}</span></div>
+                ${svarTabell(møteId, møte, stemmer, { slett: true })}` : ''}
+                <div class="gruppe"><span class="gruppe-blokk">Share</span><span class="gruppe-strek"></span></div>
+                <div class="deling-boks">
+                    <input type="text" value="${escAttr(link)}" readonly aria-label="Meeting link" onclick="this.select()">
+                    <button class="knapp primær" onclick="kopierLink('${link}')">Copy</button>
+                    <a class="knapp" href="${escAttr(link)}" target="_blank" rel="noopener">Open</a>
                 </div>`;
+            merkRulling(hoved);
         }
 
         // ── Admin: Vis redigeringsskjema ──
@@ -1136,9 +1000,6 @@
             const erNy = møteId.startsWith('ny_');
             const erHeldag = møte.heldagshendelse || false;
 
-            document.getElementById('detaljTitle').textContent = erNy ? 'Nytt møte' : 'Edit møte';
-            document.getElementById('detaljSection').classList.add('vis');
-
             if (møte.tider && møte.tider.length > 0 && møte.tider[0] && !erHeldag) {
                 timeplanDate = new Date(møte.tider[0]);
                 timeplanDate.setHours(0,0,0,0);
@@ -1146,63 +1007,82 @@
                 timeplanDate = new Date();
                 timeplanDate.setHours(0,0,0,0);
             }
+            // Heldag: start på måneden til første valgte dag (alltid den 1., så
+            // «neste måned» aldri hopper over en kort måned)
+            if (erHeldag && møte.tider && møte.tider[0]) {
+                const [å, m] = møte.tider[0].split('-').map(Number);
+                maanedDate = new Date(å, m - 1, 1);
+            } else {
+                maanedDate = new Date(); maanedDate.setDate(1);
+            }
 
             const varighetOpts = [15,30,45,60,90,120,180].map(v => {
                 const tekst = v < 60 ? v+' min' : v===60 ? '1 hour' : v===90 ? '1.5 hours' : (v/60)+' hours';
                 return `<option value="${v}" ${(møte.varighet||60)===v?'selected':''}>${tekst}</option>`;
             }).join('');
 
-            document.getElementById('detaljInnhold').innerHTML = `
-                <button class="mobil-tilbake" onclick="mobilTilbake()">← Back</button>
-                <div class="form-gruppe">
-                    <label>Title</label>
-                    <input type="text" id="editTitle" placeholder="E.g. Team meeting" value="${møte.tittel || ''}">
-                </div>
-                <div class="form-gruppe">
-                    <label>Description (optional)</label>
-                    <textarea id="editBeskrivelse" placeholder="A few words about the meeting...">${møte.beskrivelse || ''}</textarea>
-                </div>
-                <div class="type-toggle">
-                    <button id="toggleTid" class="${!erHeldag?'aktiv':''}" onclick="byttHendelsestype(false)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Time slots</button>
-                    <button id="toggleHeldag" class="${erHeldag?'aktiv':''}" onclick="byttHendelsestype(true)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>All-day event</button>
-                </div>
-                <div id="tidspunktSeksjon" style="${erHeldag?'display:none':''}">
-                    <div class="dato-varighet-rad">
-                        <div class="form-gruppe">
-                            <label>Date</label>
-                            <input type="date" id="editDate" value="${datoTilString(timeplanDate)}" onchange="byttDate(this.value)">
-                        </div>
-                        <div class="form-gruppe">
-                            <label>Duration</label>
-                            <select id="editDuration" onchange="oppdaterTimeplan()">${varighetOpts}</select>
+            document.getElementById('adminHoved').innerHTML = `
+                <button class="tilbake" onclick="avbryt()">← ${erNy ? 'Cancel' : 'Back to meeting'}</button>
+                <div class="side-hode"><div class="side-hode-tekst">
+                    <div class="side-dato">${erNy ? 'New meeting' : 'Edit meeting'}</div>
+                    <h1 class="side-tittel">${erNy ? 'New meeting' : esc(møte.tittel || '(untitled)')}</h1>
+                </div></div>
+                <div class="skjema">
+                    <div class="felt">
+                        <label for="editTitle">Title</label>
+                        <input type="text" id="editTitle" placeholder="E.g. Team meeting" value="${escAttr(møte.tittel || '')}">
+                    </div>
+                    <div class="felt">
+                        <label for="editBeskrivelse">Description (optional)</label>
+                        <textarea id="editBeskrivelse" placeholder="A few words about the meeting">${esc(møte.beskrivelse || '')}</textarea>
+                    </div>
+                    <div class="felt">
+                        <span class="felt-navn">Type</span>
+                        <div class="type-toggle" role="group" aria-label="Meeting type">
+                            <button type="button" id="toggleTid" class="${!erHeldag?'aktiv':''}" onclick="byttHendelsestype(false)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>Time slots</button>
+                            <button type="button" id="toggleHeldag" class="${erHeldag?'aktiv':''}" onclick="byttHendelsestype(true)"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="16" y1="2" x2="16" y2="6"/></svg>All-day event</button>
                         </div>
                     </div>
-                    <div class="form-gruppe">
-                        <label>Select time slots <span style="font-weight:400;color:var(--tekst-sek);">— click in the schedule</span></label>
-                        <div class="timeplan-nav">
-                            <button class="timeplan-nav-knapp" onclick="endreTimeplanDag(-1)">←</button>
-                            <div class="timeplan-dato" id="timeplanDateLabel"></div>
-                            <button class="timeplan-nav-knapp" onclick="endreTimeplanDag(1)">→</button>
+                    <div id="tidspunktSeksjon" ${erHeldag ? 'hidden' : ''}>
+                        <div class="to-felt">
+                            <div class="felt">
+                                <label for="editDate">Date</label>
+                                <input type="date" id="editDate" value="${datoTilString(timeplanDate)}" onchange="byttDate(this.value)">
+                            </div>
+                            <div class="felt">
+                                <label for="editDuration">Duration</label>
+                                <select id="editDuration" onchange="oppdaterTimeplan()">${varighetOpts}</select>
+                            </div>
                         </div>
-                        <div class="timeplan-wrapper" id="timeplanWrapper">
-                            <div class="timeplan-grid" id="timeplanGrid"></div>
+                        <div class="felt">
+                            <span class="felt-navn">Time slots</span>
+                            <p class="hint">Click in the schedule to add a slot. Click a slot to remove it.</p>
+                            <div class="timeplan-nav">
+                                <button type="button" class="timeplan-nav-knapp" onclick="endreTimeplanDag(-1)" aria-label="Previous day">←</button>
+                                <div class="timeplan-dato" id="timeplanDateLabel"></div>
+                                <button type="button" class="timeplan-nav-knapp" onclick="endreTimeplanDag(1)" aria-label="Next day">→</button>
+                            </div>
+                            <div class="timeplan-wrapper" id="timeplanWrapper">
+                                <div class="timeplan-grid" id="timeplanGrid"></div>
+                            </div>
                         </div>
                     </div>
-                </div>
-                <div id="heldagSeksjon" style="${!erHeldag?'display:none':''}">
-                    <div class="form-gruppe">
-                        <label>Select days <span style="font-weight:400;color:var(--tekst-sek);">— click on days</span></label>
-                        <div class="maaned-nav">
-                            <button class="timeplan-nav-knapp" onclick="endreMaaned(-1)">←</button>
-                            <div class="maaned-label" id="maanedLabel"></div>
-                            <button class="timeplan-nav-knapp" onclick="endreMaaned(1)">→</button>
+                    <div id="heldagSeksjon" ${!erHeldag ? 'hidden' : ''}>
+                        <div class="felt">
+                            <span class="felt-navn">Days</span>
+                            <p class="hint">Click the days people can choose between. <span id="valgteDagerTekst"></span></p>
+                            <div class="mnd-nav">
+                                <button type="button" class="timeplan-nav-knapp" onclick="endreMaaned(-1)" aria-label="Previous month">←</button>
+                                <div class="mnd-navn" id="maanedLabel"></div>
+                                <button type="button" class="timeplan-nav-knapp" onclick="endreMaaned(1)" aria-label="Next month">→</button>
+                            </div>
+                            <div class="dag-grid" id="maanedGrid"></div>
                         </div>
-                        <div class="maaned-grid" id="maanedGrid"></div>
                     </div>
-                </div>
-                <div class="knapp-gruppe">
-                    <button class="btn-primær" onclick="lagreMøte()">Save</button>
-                    <button class="btn-sekundær" onclick="avbryt()">Cancel</button>
+                    <div class="knapp-gruppe">
+                        <button class="knapp primær" onclick="lagreMøte()">Save</button>
+                        <button class="knapp" onclick="avbryt()">Cancel</button>
+                    </div>
                 </div>`;
 
             const varighetEl = document.getElementById('editDuration');
@@ -1231,8 +1111,8 @@
             møte.tider = [];
             document.getElementById('toggleTid').classList.toggle('aktiv', !erHeldag);
             document.getElementById('toggleHeldag').classList.toggle('aktiv', erHeldag);
-            document.getElementById('tidspunktSeksjon').style.display = erHeldag ? 'none' : '';
-            document.getElementById('heldagSeksjon').style.display = erHeldag ? '' : 'none';
+            document.getElementById('tidspunktSeksjon').hidden = erHeldag;
+            document.getElementById('heldagSeksjon').hidden = !erHeldag;
             if (erHeldag) oppdaterMaanedKalender();
             else oppdaterTimeplan();
         };
@@ -1248,7 +1128,7 @@
             if (!grid || !label) return;
 
             const møte = møter[currentMøteId];
-            const valgteStr = new Set(møte?.tider || []);
+            const valgteStr = new Set((møte?.tider || []).filter(t => t));
 
             const år = maanedDate.getFullYear();
             const mnd = maanedDate.getMonth();
@@ -1256,31 +1136,26 @@
 
             label.textContent = maanedDate.toLocaleDateString('en-GB', { month:'long', year:'numeric' });
 
-            const dagNavn = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-            let html = dagNavn.map(d => `<div class="maaned-dag-header">${d}</div>`).join('');
-
-            const førsteDag = new Date(år, mnd, 1);
-            // Norsk: mandag = 0
-            let startOffset = (førsteDag.getDay() + 6) % 7;
-            for (let i = 0; i < startOffset; i++) {
-                html += `<div class="maaned-dag tom"></div>`;
-            }
+            let html = ['M','T','W','T','F','S','S'].map(d => `<div class="ukedag">${d}</div>`).join('');
+            const startOffset = (new Date(år, mnd, 1).getDay() + 6) % 7;   // mandag først
+            for (let i = 0; i < startOffset; i++) html += '<span></span>';
 
             const dagerIMnd = new Date(år, mnd + 1, 0).getDate();
             for (let dag = 1; dag <= dagerIMnd; dag++) {
                 const dato = new Date(år, mnd, dag);
                 const datoStr = datoTilString(dato);
                 const erValgt = valgteStr.has(datoStr);
-                const erIDag = dato.getTime() === iDag.getTime();
-                const erFortid = dato < iDag;
-                let klasse = 'maaned-dag';
+                // Passerte dager kan ikke velges, men en valgt passert dag kan fjernes
+                if (dato < iDag && !erValgt) { html += `<span class="dag">${dag}</span>`; continue; }
+                let klasse = 'dag kand';
                 if (erValgt) klasse += ' valgt';
-                else if (erFortid) klasse += ' fortid';
-                else if (erIDag) klasse += ' i-dag';
-                html += `<div class="${klasse}" onclick="toggleDag('${datoStr}')">${dag}</div>`;
+                if (dato.getTime() === iDag.getTime()) klasse += ' i-dag';
+                html += `<button type="button" class="${klasse}" aria-pressed="${erValgt}" onclick="toggleDag('${datoStr}')">${dag}</button>`;
             }
-
             grid.innerHTML = html;
+
+            const tekst = document.getElementById('valgteDagerTekst');
+            if (tekst) tekst.textContent = valgteStr.size ? `${valgteStr.size} ${valgteStr.size === 1 ? 'day' : 'days'} selected.` : '';
         }
 
         window.toggleDag = (datoStr) => {
@@ -1403,7 +1278,10 @@
         window.redigerMøte = id => {
             currentMøteId = id;
             redigeringsModus = true;
+            adminVisning = 'møte';
+            redigeringsKopi = JSON.parse(JSON.stringify(møter[id]));
             visSkjema(id);
+            tilToppen();
         };
 
         window.lagreMøte = async () => {
@@ -1434,22 +1312,20 @@
                     ensureStemmerListener(nyId);
                 }
                 redigeringsModus = false;
+                redigeringsKopi = null;
                 renderMøteListe();
                 renderMøteDetaljer(currentMøteId);
             } catch(e) { alert('Error saving: ' + e.message); }
         };
 
         window.avbryt = () => {
-            if (currentMøteId?.startsWith('ny_')) {
-                delete møter[currentMøteId];
-                currentMøteId = null;
-                document.getElementById('detaljSection').classList.remove('vis');
-                if (erMobil()) visMobilListe();
-            } else {
-                redigeringsModus = false;
-                renderMøteDetaljer(currentMøteId);
+            if (!currentMøteId || currentMøteId.startsWith('ny_')) {
+                visAlleMøter();                 // forkaster utkastet
+                return;
             }
-            renderMøteListe();
+            forkastUtkast();                    // setter møtet tilbake slik det var
+            renderSidepanel();
+            renderMøteDetaljer(currentMøteId);
         };
 
         // Myk sletting: flytt til papirkurv (permanent slettes automatisk etter 30 dager)
@@ -1460,9 +1336,10 @@
                 if (møter[id]) møter[id].slettetTid = Date.now();
                 currentMøteId = null;
                 redigeringsModus = false;
+                redigeringsKopi = null;
+                adminVisning = 'liste';
                 renderMøteListe();
-                document.getElementById('detaljSection').classList.remove('vis');
-                if (erMobil()) visMobilListe();
+                tilToppen();
             } catch(e) { alert('Error deleting: ' + e.message); }
         };
 
@@ -1553,15 +1430,15 @@
                     // Navn er identiteten kun for visning; egen uid eier stemmedokumentet.
                     // Bruk et navn en ANNEN deltaker allerede har? Bare advar, ikke lås.
                     if (navnErTattAv(møteIdFraUrl, navn, participantUid)) {
-                        inp.style.borderColor = '#f87171';
-                        inp.title = 'This name is already taken — please choose another';
+                        inp.classList.add('navn-tatt');
+                        inp.title = 'This name is already taken. Please choose another.';
                         return;
                     }
-                    inp.style.borderColor = '';
+                    inp.classList.remove('navn-tatt');
                     inp.title = '';
                     localStorage.setItem('deltaker_navn_' + møteIdFraUrl, navn);
                 } else {
-                    inp.style.borderColor = '';
+                    inp.classList.remove('navn-tatt');
                     inp.title = '';
                     localStorage.removeItem('deltaker_navn_' + møteIdFraUrl);
                 }
@@ -1572,347 +1449,160 @@
             }, immediate ? 0 : 400);
         };
 
+        // Knappene under velgeren (vises når navnet er fylt inn)
+        function deltakerKnapper(møteId, navn, heldag) {
+            if (!navn) return '';
+            const ingen  = heldag ? `ingenAvDisse('${møteId}')` : `ingenAvTider('${møteId}')`;
+            const ferdig = heldag ? `lagreKalenderValg('${møteId}')` : `lagreTidValg('${møteId}')`;
+            return `<div class="knapp-gruppe">
+                    <button class="knapp fare" onclick="${ingen}">None of the above</button>
+                    <button class="knapp primær" onclick="${ferdig}">Done</button>
+                </div>
+                <p class="lagret-tekst">Your answers are saved automatically as you tap.</p>`;
+        }
+
+        // Alles svar, med deltakerens egen rad markert
+        function deltakerOversikt(møteId, møte, stemmer, navn) {
+            const antall = Object.keys(stemmer).length;
+            if (!antall) return '';
+            return `<div class="gruppe"><span class="gruppe-blokk">Overview</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(antall)} ${svarOrd(antall)}</span></div>`
+                + svarTabell(møteId, møte, stemmer, { meg: navn });
+        }
+
+        // Sett fokus tilbake på samme dag/tid etter at visningen er tegnet på nytt
+        function gjenopprettFokus(cont, nøkkel) {
+            if (!nøkkel) return;
+            const el = [...cont.querySelectorAll('[data-valg]')].find(e => e.dataset.valg === nøkkel);
+            if (el) el.focus({ preventScroll: true });
+        }
+
         function renderParticipantTimes(møteId, møte) {
             const navn    = localStorage.getItem('deltaker_navn_' + møteId) || null;
             const stemmer = møte.stemmer || {};
+            const antallSvar = Object.keys(stemmer).length;
+            const n = (møte.tider || []).length;
 
-            // Always show møte-header
-            const møteHeaderEl = document.getElementById('møteHeader');
-            if (møteHeaderEl) {
-                møteHeaderEl.style.display = 'block';
-                const h2 = document.getElementById('deltakerMøteTitle');
-                if (h2) h2.textContent = møte.tittel || '';
-                const besk = document.getElementById('deltakerMøteBeskrivelse');
-                if (besk) besk.textContent = møte.beskrivelse || '';
-            }
+            // Overskrift: type / antall valg / antall svar
+            const type = møte.heldagshendelse ? 'All-day event' : 'Time slots / ' + varighetTekst(møte.varighet);
+            document.getElementById('deltakerEyebrow').textContent = `${type} / ${pad2(n)} ${enhet(møte, n)} / ${pad2(antallSvar)} ${svarOrd(antallSvar)}`;
+            document.getElementById('deltakerMøteTitle').textContent = møte.tittel || '';
+            document.getElementById('deltakerMøteBeskrivelse').textContent = møte.beskrivelse || '';
+
             if (møte.heldagshendelse) {
                 renderParticipantKalender(møteId, møte, navn, stemmer);
                 return;
             }
 
-            // ── Day-view grid (all days with slots in one horizontal view) ──
-            const fmt2 = d => new Date(d).toLocaleString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false});
-            const sluttFmt = tid => fmt2(new Date(tid).getTime() + (møte.varighet||60)*60000);
-
-            // Group slots by calendar date (YYYY-MM-DD), only days with actual slots
-            const dayMap = {}; // 'YYYY-MM-DD' → [tid, ...]
+            // ── Tidspunkter: én kolonne per dag som har tider ──
+            const sluttFmt = tid => klokke(new Date(new Date(tid).getTime() + (møte.varighet||60)*60000));
+            const dayMap = {};
             møte.tider.forEach(tid => {
-                // Slots lagres som lokal tid (YYYY-MM-DDTHH:mm). Bruk dato-delen
-                // direkte — toISOString() ville skjøvet tidlige slots til feil dag.
+                // Lagret som lokal tid (YYYY-MM-DDTHH:mm): bruk dato-delen direkte,
+                // toISOString() ville skjøvet tidlige tider til feil dag.
                 const dateKey = tid.slice(0,10);
-                if (!dayMap[dateKey]) dayMap[dateKey] = [];
-                dayMap[dateKey].push(tid);
+                (dayMap[dateKey] = dayMap[dateKey] || []).push(tid);
             });
             const sortedDates = Object.keys(dayMap).sort();
 
-            // Day-view constants
             const PX_PER_MIN = 1.0;
             const varMin = møte.varighet || 60;
-            const minMinutes = 6 * 60;
-            const maxMinutes = 22 * 60;
-            const totalMin   = maxMinutes - minMinutes;
-            const gridHeight = totalMin * PX_PER_MIN;
-
-            // Find earliest slot for auto-scroll
+            const minMinutes = 6 * 60, maxMinutes = 22 * 60;
+            const gridHeight = (maxMinutes - minMinutes) * PX_PER_MIN;
             let earliestSlotMin = maxMinutes;
             møte.tider.forEach(tid => {
                 const m = new Date(tid).getHours() * 60 + new Date(tid).getMinutes();
                 if (m < earliestSlotMin) earliestSlotMin = m;
             });
             const scrollToPx = Math.max(0, (earliestSlotMin - minMinutes - 30) * PX_PER_MIN);
-
-            // Hour labels
             const hours = [];
             for (let h = minMinutes / 60; h <= maxMinutes / 60; h++) hours.push(h);
-
-            const timeAxisW = 40;
-            const colMinW   = 80;
+            const timeAxisW = 44, colMinW = 84;
             const SCROLL_H  = window.innerWidth < 769 ? 260 : 420;
-            const dayNames  = ['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];
-
-            let tiderHtml = '';
-
-            // Instruction
-            if (navn) {
-                tiderHtml += `<div style="font-size:13px;color:var(--tekst-sek);margin-bottom:10px;">Tap the time slots you are available.</div>`;
-            }
-
-            // Outer wrapper: horizontal scroll, then vertical scroll inside
-            tiderHtml += `<div style="overflow-x:auto;border:1px solid var(--kant);border-radius:8px;">`;
-
-            // Day header row (outside the vertical scroll, stays visible)
             const totalGridW = timeAxisW + sortedDates.length * colMinW;
-            tiderHtml += `<div style="display:flex;min-width:${totalGridW}px;border-bottom:1px solid var(--kant);background:var(--hvit);position:sticky;top:0;z-index:2;">`;
-            tiderHtml += `<div style="width:${timeAxisW}px;flex-shrink:0;"></div>`;
+            const mine = navn ? (stemmer[navn] || {}) : {};
+            const antallValgt = møte.tider.filter(t => mine[t] === 'ja').length;
+
+            let html = `<div class="gruppe"><span class="gruppe-blokk aksent">Pick times</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(antallValgt)} selected</span></div>`;
+            html += `<p class="hint" style="margin-bottom:.75rem">${navn ? 'Tap the times you are available.' : 'Enter your name above, then tap the times you are available.'}</p>`;
+            html += `<div class="slot-ramme" id="slotRamme">`;
+            html += `<div class="slot-hode" style="min-width:${totalGridW}px;"><div style="width:${timeAxisW}px;flex-shrink:0;"></div>`;
             sortedDates.forEach(dateKey => {
                 const dt = new Date(dateKey + 'T00:00:00');
-                const dayLabel = dayNames[dt.getDay()];
-                const dateLabel = dt.toLocaleDateString('en-GB',{day:'numeric',month:'short'});
-                // Show month header if first of that month
-                tiderHtml += `<div style="flex:1;min-width:${colMinW}px;text-align:center;font-family:'Syne',sans-serif;font-weight:700;font-size:11px;color:var(--tekst-sek);padding:6px 4px 4px;">
-                    ${dayLabel}<br><span style="font-weight:400;font-size:10px;">${dateLabel}</span>
-                </div>`;
+                html += `<div class="slot-dag" style="min-width:${colMinW}px;">${dt.toLocaleDateString('en-GB',{weekday:'short'})}<br><span>${dt.toLocaleDateString('en-GB',{day:'numeric',month:'short'})}</span></div>`;
             });
-            tiderHtml += `</div>`;
-
-            // Vertical scroll container
-            tiderHtml += `<div id="dayScrollMain" style="height:${SCROLL_H}px;overflow-y:auto;">`;
-
-            // Grid body
-            tiderHtml += `<div style="display:flex;position:relative;min-width:${totalGridW}px;">`;
-
-            // Time axis
-            tiderHtml += `<div style="width:${timeAxisW}px;flex-shrink:0;position:relative;height:${gridHeight}px;">`;
+            html += `</div>`;
+            html += `<div id="dayScrollMain" style="height:${SCROLL_H}px;overflow-y:auto;">`;
+            html += `<div style="display:flex;position:relative;min-width:${totalGridW}px;">`;
+            html += `<div style="width:${timeAxisW}px;flex-shrink:0;position:relative;height:${gridHeight}px;">`;
             hours.forEach(h => {
-                const top = (h * 60 - minMinutes) * PX_PER_MIN;
-                tiderHtml += `<div style="position:absolute;top:${top}px;right:6px;font-size:10px;color:var(--tekst-sek);font-family:'Syne',sans-serif;transform:translateY(-50%);white-space:nowrap;">${String(h).padStart(2,'0')}:00</div>`;
+                html += `<div class="slot-time" style="top:${(h * 60 - minMinutes) * PX_PER_MIN}px;">${String(h).padStart(2,'0')}:00</div>`;
             });
-            tiderHtml += `</div>`;
-
-            // One column per date
+            html += `</div>`;
             sortedDates.forEach(dateKey => {
-                const slotsThisDay = dayMap[dateKey];
-                tiderHtml += `<div style="flex:1;min-width:${colMinW}px;position:relative;height:${gridHeight}px;border-left:1px solid var(--kant);">`;
-
-                // Hour gridlines
-                hours.forEach(h => {
-                    const top = (h * 60 - minMinutes) * PX_PER_MIN;
-                    tiderHtml += `<div style="position:absolute;top:${top}px;left:0;right:0;border-top:1px solid var(--kant);opacity:0.35;"></div>`;
-                });
-
-                // Slot blocks
-                slotsThisDay.forEach(tid => {
+                html += `<div class="slot-kolonne" style="min-width:${colMinW}px;height:${gridHeight}px;">`;
+                hours.forEach(h => { html += `<div class="slot-strek" style="top:${(h * 60 - minMinutes) * PX_PER_MIN}px;"></div>`; });
+                dayMap[dateKey].forEach(tid => {
                     const dt = new Date(tid);
-                    const startMin = dt.getHours() * 60 + dt.getMinutes();
-                    const top    = (startMin - minMinutes) * PX_PER_MIN;
-                    const height = varMin * PX_PER_MIN - 3;
+                    const top = (dt.getHours() * 60 + dt.getMinutes() - minMinutes) * PX_PER_MIN;
+                    const valgt = mine[tid] === 'ja';
                     const tidEsc = tid.replace(/'/g,"\\'");
-                    const minStemme = navn ? (stemmer[navn]?.[tid] || null) : null;
-                    let bg, border, textCol;
-                    if (minStemme === 'ja') { bg='#d1fae5'; border='#6ee7b7'; textCol='#065f46'; }
-                    else                    { bg='var(--primær-lys)'; border='var(--primær)'; textCol='var(--primær-mørk)'; }
-                    const startTime = fmt2(tid);
-                    const endTime   = sluttFmt(tid);
-                    const cursor = 'pointer';
-                    const click  = `onclick="stemCycle('${møteId}','${tidEsc}')"`;
-                    const hover  = `onmouseover="this.style.opacity='0.75'" onmouseout="this.style.opacity='1'"`;
-                    tiderHtml += `<div ${click} ${hover}
-                        style="position:absolute;top:${top}px;left:3px;right:3px;height:${height}px;
-                               border-radius:5px;background:${bg};border:2px solid ${border};color:${textCol};
-                               display:flex;align-items:center;justify-content:center;
-                               font-family:'Syne',sans-serif;font-size:10px;font-weight:700;
-                               text-align:center;cursor:${cursor};user-select:none;
-                               transition:background 0.15s,border-color 0.15s;overflow:hidden;white-space:nowrap;">
-                        ${startTime}–${endTime}
-                    </div>`;
+                    html += `<button type="button" class="slot${valgt ? ' valgt' : ''}" data-valg="${escAttr(tid)}" aria-pressed="${valgt}" style="top:${top}px;height:${varMin * PX_PER_MIN - 3}px;" onclick="stemCycle('${møteId}','${tidEsc}')">${klokke(dt)}–${sluttFmt(tid)}</button>`;
                 });
-                tiderHtml += `</div>`;
+                html += `</div>`;
             });
+            html += `</div></div></div>`;
+            html += `<div class="forklaring"><span><i style="background:var(--aksent)"></i>Available</span><span><i style="background:var(--aksent-lys);border:1.5px solid var(--aksent-mid)"></i>Not selected</span></div>`;
+            html += deltakerKnapper(møteId, navn, false);
+            html += deltakerOversikt(møteId, møte, stemmer, navn);
 
-            tiderHtml += `</div>`; // flex row
-            tiderHtml += `</div>`; // vertical scroll
-            tiderHtml += `</div>`; // outer horizontal scroll
-
-            if (navn) {
-                tiderHtml += `<div style="display:flex;gap:12px;font-size:11px;color:var(--tekst-sek);margin:8px 0 12px;flex-wrap:wrap;">
-                    <span style="display:flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;border-radius:3px;background:#d1fae5;border:1.5px solid #6ee7b7;display:inline-block;"></span> Available</span>
-                    <span style="display:flex;align-items:center;gap:4px;"><span style="width:12px;height:12px;border-radius:3px;background:var(--primær-lys);border:1.5px solid var(--primær);display:inline-block;"></span> Not available</span>
-                    <span style="opacity:0.6;">(Tap to toggle)</span>
-                </div>`;
-            }
-            // Resultater for deltaker - samme tabell som admin
-            const antallParticipante = Object.keys(stemmer).length;
-            let resultatHtml = '';
-            if (antallParticipante > 0) {
-                const jaPerTid = {};
-                møte.tider.forEach(tid => {
-                    jaPerTid[tid] = Object.values(stemmer).filter(s => s[tid] === 'ja').length;
-                });
-                const maxJa = Math.max(...Object.values(jaPerTid), 0);
-                const alleAvailableTimes = møte.tider.filter(t => jaPerTid[t] === antallParticipante);
-
-                function tidFarge(tid) {
-                    const ja = jaPerTid[tid] || 0;
-                    if (ja === antallParticipante) return '#d1fae5';
-                    if (ja === maxJa && ja > 0) return '#fef3c7';
-                    return '#eff6ff';
-                }
-
-                // Single flat table: columns = all slots sorted by time, rows = participants
-                const sortedTider = [...møte.tider].sort();
-                const fmtTime = d => new Date(d).toLocaleString('en-GB',{hour:'2-digit',minute:'2-digit',hour12:false});
-                const fmtEnd  = t => fmtTime(new Date(t).getTime() + (møte.varighet||60)*60000);
-
-                let tabell = '<div id="timeslotScrollHintRow" style="display:flex;align-items:center;justify-content:flex-end;margin-bottom:4px;gap:6px;font-size:12px;color:var(--primær);font-weight:600;font-family:\'Syne\',sans-serif;"><span id="timeslotScrollHint">Scroll for more &rsaquo;</span></div><div style="position:relative;"><div id="timeslotOverviewScroll" style="overflow-x:auto;border-radius:8px;border:1px solid var(--kant);">';
-
-                tabell += '<table class="resultater-tabell" style="margin-top:0;">';
-
-                // Header row with date+time per column
-                tabell += '<thead><tr><th style="min-width:80px;white-space:nowrap;">Participant</th>';
-                sortedTider.forEach(tid => {
-                    const dateLabel = new Date(tid).toLocaleDateString('en-GB',{weekday:'short',day:'numeric',month:'short'});
-                    tabell += `<th style="text-align:center;background:${tidFarge(tid)};padding:4px 8px;white-space:nowrap;font-size:11px;">
-                        <div style="font-weight:400;opacity:0.75;">${dateLabel}</div>
-                        <div>${fmtTime(tid)}</div>
-                        <div style="font-weight:400;font-size:10px;opacity:0.7;">–${fmtEnd(tid)}</div>
-                    </th>`;
-                });
-                tabell += '</tr></thead><tbody>';
-
-                // One row per participant
-                Object.keys(stemmer).forEach(deltakerNavn => {
-                    tabell += `<tr><td><strong>${esc(deltakerNavn)}</strong></td>`;
-                    sortedTider.forEach(tid => {
-                        const v = stemmer[deltakerNavn]?.[tid] || null;
-                        tabell += `<td style="text-align:center;background:${tidFarge(tid)};padding:6px 8px;" class="${v==='ja'?'stemme-ja':''}">​${v==='ja'?'✓':'<span style="color:#f87171;">✗</span>'}</td>`;
-                    });
-                    tabell += '</tr>';
-                });
-                tabell += '</tbody></table></div><div id="timeslotScrollFade" style="position:absolute;top:0;right:0;bottom:0;width:56px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.96));pointer-events:none;border-radius:0 8px 8px 0;transition:opacity 0.4s;"></div></div>';
-
-                resultatHtml = `<div class="resultater-deltaker"><div class="resultater-deltaker-tittel">Overview</div>${tabell}</div>`;
-            }
-
-            const suksess = navn
-                ? `<div style="font-size:12px;color:var(--tekst-sek);margin:16px 0 4px;text-align:center;">Your answers are saved automatically as you tap.</div><div style="display:flex;gap:10px;margin-top:8px;">
-                    <button onclick="ingenAvTider('${møteId}')" style="flex:1;padding:14px 12px;background:#fee2e2;color:#991b1b;border:2px solid #fca5a5;border-radius:var(--rs);font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;" onmouseover="this.style.background='#fecaca'" onmouseout="this.style.background='#fee2e2'">None of the above</button>
-                    <button onclick="lagreTidValg('${møteId}')" style="flex:1;padding:14px 12px;background:var(--primær);color:white;border:none;border-radius:var(--rs);font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;" onmouseover="this.style.background='var(--primær-mørk)'" onmouseout="this.style.background='var(--primær)'">Done</button>
-                  </div>`
-                : '';
-
-            document.getElementById('deltakerTimesContainer').innerHTML =
-                tiderHtml + suksess + resultatHtml;
-
-            // Auto-scroll vertical container to the earliest slot
+            // Behold rulleposisjonen og fokus når visningen tegnes på nytt etter en stemme
+            const cont = document.getElementById('deltakerTimesContainer');
+            const forrigeTopp = document.getElementById('dayScrollMain')?.scrollTop;
+            const forrigeVenstre = document.getElementById('slotRamme')?.scrollLeft;
+            const fokus = document.activeElement?.dataset?.valg;
+            cont.innerHTML = html;
             const dayScrollEl = document.getElementById('dayScrollMain');
-            if (dayScrollEl) dayScrollEl.scrollTop = scrollToPx;
-
-            // Show/hide scroll hint and fade for overview table
-            const tsScrollEl  = document.getElementById('timeslotOverviewScroll');
-            const tsHintRow   = document.getElementById('timeslotScrollHintRow');
-            const tsHintEl    = document.getElementById('timeslotScrollHint');
-            const tsFadeEl    = document.getElementById('timeslotScrollFade');
-            if (tsScrollEl) {
-                if (tsScrollEl.scrollWidth <= tsScrollEl.clientWidth) {
-                    if (tsHintRow) tsHintRow.style.display = 'none';
-                    if (tsFadeEl)  tsFadeEl.style.display  = 'none';
-                } else {
-                    tsScrollEl.addEventListener('scroll', () => {
-                        if (tsHintEl) tsHintEl.style.opacity = '0';
-                        if (tsFadeEl) tsFadeEl.style.opacity = '0';
-                    }, { once: true });
-                }
-            }
+            if (dayScrollEl) dayScrollEl.scrollTop = forrigeTopp != null ? forrigeTopp : scrollToPx;
+            const ramme = document.getElementById('slotRamme');
+            if (ramme && forrigeVenstre) ramme.scrollLeft = forrigeVenstre;
+            merkRulling(cont);
+            gjenopprettFokus(cont, fokus);
         }
 
         function renderParticipantKalender(møteId, møte, navn, stemmer) {
             const valgteStr = new Set(møte.tider || []);
-            const mineStemmer = navn ? (stemmer[navn] || {}) : {};
+            const mine = navn ? (stemmer[navn] || {}) : {};
+            const antallValgt = (møte.tider || []).filter(t => mine[t] === 'ja').length;
+            const måneder = [...new Set((møte.tider || []).map(t => t.slice(0, 7)))].sort();
 
-            // Finn alle måneder med valgte dager
-            const månederMedDays = [...new Set(møte.tider.map(t => t.slice(0,7)))].sort();
-
-            function byggKalender() {
-                const dagNavn = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
-                let html = '';
-
-                // Render all months with dates stacked vertically — no navigation needed
-                månederMedDays.forEach((mndKey, idx) => {
-                    const [årstall, mndNr] = mndKey.split('-').map(Number);
-                    const label = new Date(årstall, mndNr - 1, 1).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
-
-                    if (idx > 0) html += `<div style="border-top:2px solid var(--kant);margin:24px 0 0;"></div>`;
-                    html += `<div style="font-family:'Syne',sans-serif;font-weight:700;font-size:15px;margin:${idx === 0 ? '4px' : '16px'} 0 10px;">${label}</div>`;
-                    html += `<div class="maaned-grid">`;
-                    html += dagNavn.map(d => `<div class="maaned-dag-header">${d}</div>`).join('');
-
-                    const førsteDag = new Date(årstall, mndNr - 1, 1);
-                    const startOffset = (førsteDag.getDay() + 6) % 7;
-                    for (let i = 0; i < startOffset; i++) html += `<div class="deltaker-dag tom"></div>`;
-
-                    const dagerIMnd = new Date(årstall, mndNr, 0).getDate();
-                    for (let dag = 1; dag <= dagerIMnd; dag++) {
-                        const datoStr = `${årstall}-${String(mndNr).padStart(2,'0')}-${String(dag).padStart(2,'0')}`;
-                        if (!valgteStr.has(datoStr)) {
-                            html += `<div class="deltaker-dag" style="opacity:0.25;cursor:default;">${dag}</div>`;
-                            continue;
-                        }
-                        const svar = mineStemmer[datoStr] || null;
-                        let klasse = 'deltaker-dag';
-                        let svarTekst = '';
-                        if (svar === 'ja') { klasse += ' kan'; svarTekst = '✓'; }
-                        html += `<div class="${klasse}" onclick="stemKalender('${møteId}','${datoStr}')">
-                            <div class="dag-nr">${dag}</div>
-                            ${svarTekst ? `<div class="dag-svar">${svarTekst}</div>` : ''}
-                        </div>`;
-                    }
-                    html += `</div>`;
-                });
-
-                // Buttons — always visible once user has a name
-                const suksess = navn
-                    ? `<div style="font-size:12px;color:var(--tekst-sek);margin:16px 0 4px;text-align:center;">Your answers are saved automatically as you tap.</div><div style="display:flex;gap:10px;margin-top:8px;">
-                        <button onclick="ingenAvDisse('${møteId}')" style="flex:1;padding:14px 12px;background:#fee2e2;color:#991b1b;border:2px solid #fca5a5;border-radius:var(--rs);font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;" onmouseover="this.style.background='#fecaca'" onmouseout="this.style.background='#fee2e2'">None of the above</button>
-                        <button onclick="lagreKalenderValg('${møteId}')" style="flex:1;padding:14px 12px;background:var(--primær);color:white;border:none;border-radius:var(--rs);font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;" onmouseover="this.style.background='var(--primær-mørk)'" onmouseout="this.style.background='var(--primær)'">Done</button>
-                    </div>`
-                    : '';
-
-                // Overview table (shown below the button)
-                const antallParticipante = Object.keys(stemmer).length;
-                let tabellHtml = '';
-                if (antallParticipante > 0) {
-                    const jaPerDag = {};
-                    møte.tider.forEach(d => { jaPerDag[d] = Object.values(stemmer).filter(s => s[d] === 'ja').length; });
-                    const maxJa = Math.max(...Object.values(jaPerDag), 0);
-
-                    const fmt = d => new Date(d + 'T00:00:00').toLocaleDateString('en-GB', { weekday:'short', day:'numeric', month:'short' });
-                    const tidFarge = d => {
-                        const ja = jaPerDag[d] || 0;
-                        if (ja === antallParticipante) return '#d1fae5';
-                        if (ja === maxJa && ja > 0) return '#fef3c7';
-                        return '#eff6ff';
-                    };
-
-                    let tabell = `<div style="margin-top:20px;border-top:2px solid var(--kant);padding-top:16px;"><div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:8px;"><div style="font-family:'Syne',sans-serif;font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:0.5px;color:var(--tekst-sek);">Overview</div><div id="overviewScrollHintRow" style="display:flex;align-items:center;gap:4px;font-size:12px;color:var(--primær);font-weight:600;font-family:'Syne',sans-serif;"><span id="overviewScrollHint">Scroll for more &rsaquo;</span></div></div><div style="position:relative;"><div id="overviewScroll" style="overflow-x:auto;border-radius:8px;border:1px solid var(--kant);">`;
-                    tabell += '<table class="resultater-tabell"><thead><tr><th>Participant</th>';
-                    møte.tider.forEach(d => { tabell += `<th style="text-align:center;background:${tidFarge(d)};padding:6px 8px;font-size:11px;">${fmt(d)}</th>`; });
-                    tabell += '</tr></thead><tbody>';
-                    Object.keys(stemmer).forEach(n => {
-                        tabell += `<tr><td><strong>${esc(n)}</strong></td>`;
-                        møte.tider.forEach(d => {
-                            const v = stemmer[n]?.[d] || '–';
-                            tabell += `<td style="text-align:center;background:${tidFarge(d)};" class="${v==='ja'?'stemme-ja':''}">​${v==='ja'?'✓':'<span style="color:#f87171;">✗</span>'}</td>`;
-                        });
-                        tabell += '</tr>';
-                    });
-                    tabell += `</tbody></table></div><div id="overviewScrollFade" style="position:absolute;top:0;right:0;bottom:0;width:56px;background:linear-gradient(to right,transparent,rgba(255,255,255,0.96));pointer-events:none;border-radius:0 8px 8px 0;transition:opacity 0.4s;"></div></div></div>`;
-                    tabellHtml = tabell;
+            let html = `<div class="gruppe"><span class="gruppe-blokk aksent">Pick days</span><span class="gruppe-strek"></span><span class="gruppe-teller">${pad2(antallValgt)} selected</span></div>`;
+            if (!navn) html += '<p class="hint" style="margin-bottom:.75rem">Enter your name above, then tap the days you can attend.</p>';
+            html += '<div class="mnd-rad">';
+            måneder.forEach(mndKey => {
+                const [år, mndNr] = mndKey.split('-').map(Number);
+                const label = new Date(år, mndNr - 1, 1).toLocaleDateString('en-GB', { month: 'long', year: 'numeric' });
+                let celler = ['M','T','W','T','F','S','S'].map(d => `<div class="ukedag">${d}</div>`).join('');
+                const startOffset = (new Date(år, mndNr - 1, 1).getDay() + 6) % 7;   // mandag først
+                for (let i = 0; i < startOffset; i++) celler += '<span></span>';
+                const dagerIMnd = new Date(år, mndNr, 0).getDate();
+                for (let dag = 1; dag <= dagerIMnd; dag++) {
+                    const datoStr = `${år}-${String(mndNr).padStart(2,'0')}-${String(dag).padStart(2,'0')}`;
+                    if (!valgteStr.has(datoStr)) { celler += `<span class="dag">${dag}</span>`; continue; }
+                    const valgt = mine[datoStr] === 'ja';
+                    const lang = new Date(år, mndNr - 1, dag).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+                    celler += `<button type="button" class="dag kand${valgt ? ' valgt' : ''}" data-valg="${datoStr}" aria-pressed="${valgt}" aria-label="${lang}" onclick="stemKalender('${møteId}','${datoStr}')">${dag}</button>`;
                 }
+                html += `<div class="mnd"><div class="mnd-navn">${label}</div><div class="dag-grid">${celler}</div></div>`;
+            });
+            html += '</div>';
+            html += deltakerKnapper(møteId, navn, true);
+            html += deltakerOversikt(møteId, møte, stemmer, navn);
 
-
-                document.getElementById('deltakerTimesContainer').innerHTML = html + suksess + tabellHtml;
-
-                // Fade scroll hint and gradient when user scrolls the overview, hide if not scrollable
-                const scrollEl   = document.getElementById('overviewScroll');
-                const hintRow    = document.getElementById('overviewScrollHintRow');
-                const hintEl     = document.getElementById('overviewScrollHint');
-                const fadeEl     = document.getElementById('overviewScrollFade');
-                if (scrollEl) {
-                    if (scrollEl.scrollWidth <= scrollEl.clientWidth) {
-                        if (hintRow) hintRow.style.display = 'none';
-                        if (fadeEl)  fadeEl.style.display  = 'none';
-                    } else {
-                        scrollEl.addEventListener('scroll', () => {
-                            if (hintEl) hintEl.style.opacity = '0';
-                            if (fadeEl) fadeEl.style.opacity = '0';
-                        }, { once: true });
-                    }
-                }
-
-                // Popup check (auto-show on first completion via calendar click)
-            }
-
-            byggKalender();
+            const cont = document.getElementById('deltakerTimesContainer');
+            const fokus = document.activeElement?.dataset?.valg;
+            cont.innerHTML = html;
+            merkRulling(cont);
+            gjenopprettFokus(cont, fokus);
         }
 
         // ── Deltaker: skriv KUN eget stemmedokument (schedule_moter/{id}/stemmer/{uid}) ──
@@ -1923,9 +1613,9 @@
         function visNavnTatt() {
             const inp = document.getElementById('deltakerNavnInput');
             if (!inp) return;
-            inp.style.borderColor = '#f87171';
-            inp.title = 'This name is already taken — please choose another';
-            setTimeout(() => { inp.style.borderColor = ''; inp.title = ''; }, 4000);
+            inp.classList.add('navn-tatt');
+            inp.title = 'This name is already taken. Please choose another.';
+            setTimeout(() => { inp.classList.remove('navn-tatt'); inp.title = ''; }, 4000);
         }
         // mutate(svar) endrer deltakerens eget svar-map ({tid:'ja'}) in-place
         async function skrivEgenStemme(møteId, mutate) {
@@ -2047,12 +1737,12 @@
 
     </script>
 
-    <!-- Name required modal -->
-    <div id="navnPåkrevdModal" style="display:none;position:fixed;inset:0;background:rgba(0,0,0,0.45);z-index:10000;align-items:center;justify-content:center;">
-        <div style="background:white;border-radius:16px;padding:36px 28px;text-align:center;max-width:300px;width:90%;box-shadow:0 8px 40px rgba(0,0,0,0.22);">
-            <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:18px;color:var(--tekst);margin-bottom:8px;">Enter your name first</div>
-            <div style="font-size:14px;color:var(--tekst-sek);margin-bottom:24px;">Please enter your name in the field above before selecting dates.</div>
-            <button onclick="document.getElementById('navnPåkrevdModal').style.display='none';document.getElementById('deltakerNavnInput')?.focus();" style="background:var(--primær);color:white;border:none;border-radius:var(--rs);padding:12px 32px;font-family:'Syne',sans-serif;font-weight:700;font-size:14px;cursor:pointer;" onmouseover="this.style.background='var(--primær-mørk)'" onmouseout="this.style.background='var(--primær)'">OK</button>
+    <!-- Navn påkrevd-modal -->
+    <div id="navnPåkrevdModal" class="modal">
+        <div class="modal-boks" role="dialog" aria-modal="true" aria-labelledby="navnPåkrevdTittel">
+            <div class="modal-tittel" id="navnPåkrevdTittel">Enter your name first</div>
+            <div class="modal-tekst">Please enter your name in the field above before selecting.</div>
+            <button class="knapp primær" onclick="document.getElementById('navnPåkrevdModal').style.display='none';document.getElementById('deltakerNavnInput')?.focus();">OK</button>
         </div>
     </div>
 </body>
