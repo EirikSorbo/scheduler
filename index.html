@@ -3,15 +3,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-    <meta name="theme-color" content="#18181b">
+    <meta name="theme-color" content="#ffffff">
     <meta name="mobile-web-app-capable" content="yes">
     <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
     <meta name="apple-mobile-web-app-title" content="Schedule">
     <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC">
     <link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC">
     <script>
-        const _manifest = {name:'Schedule — Meeting Planner',short_name:'Schedule',start_url:'/scheduler/',display:'standalone',scope:'/scheduler/',theme_color:'#18181b',background_color:'#f5f5f6',icons:[{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC',sizes:'192x192',type:'image/png'},{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAJxklEQVR4nO3dS27iQBRAUafFblgaA9bCgKWxHvcoUrpF+CROjOueswBUg7xXN7ZC3uZ5nicAIOXP2gcAAH6fAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCdmsfAJZ2Pl0W+6zDcb/YZ/G7/BzAbZ4AAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABL3N8zyvfQhe3/l0WfsIwIMOx/3aR2ADBABXufBhHIKAawQA/3Dxw7iEAB8JAKZpcvFDiRBgmgRAnosfuoRAm78CCHP5Q5sd0CYAogw+ME12QZlXADGGHfiMVwItngCEuPyBW+yIFgEQYbCBR9gVHQIAAIIEQICiB55hZzQIgMEZZOAr7I7xCYCBGWDgO+yQsQkAAAgSAINS7sAS7JJxCQAACBIAA1LswJLslDEJAAAI8r8ABvPTpe67wuF1mX+esVv7AGyDwYfX9z6nHtnzCK8AuMvlD9tiZnmEAOAmiwS2yexyjwAYyNKP/SwQ2LalZ9irhbEIAAAIEgBc5bd/GINZ5jMCAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQbu0D8JrOp8vaRwDgB3kCAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCBfBMRVh+N+7SMAC/HFXlzjCQAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECgKvOp8vaRwAWYJb5jAAAgCABMJDDcb/o5/nNAbZt6RleesewLgHATSIAtsnsco8A4C6LBLbFzPKI3doHYBveF4pHgPC6XPw8422e53ntQ7AsSwBYmvgfj1cAABAkAAak1IEl2SljEgAAECQABqXYgSXYJeMSAAAQJAAGptyB77BDxiYABmeAga+wO8YnAAIMMvAMO6NBAABAkACIUPTAI+yKDgEQYrCBW+yIFv8LIMr/CwDeufibPAGIMvDANNkFZQIgzOBDmx3Q5hUA0zR5JQAlLn6mSQDwHyEA43Lx85EA4CohAONw8XONAOAhggC2w4XPIwQAAAT5KwAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABD0F9FH0buqWSHVAAAAAElFTkSuQmCC',sizes:'512x512',type:'image/png',purpose:'any maskable'}]};
+        const _manifest = {name:'Schedule — Meeting Planner',short_name:'Schedule',start_url:'/scheduler/',display:'standalone',scope:'/scheduler/',theme_color:'#ffffff',background_color:'#f5f5f6',icons:[{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAC6ElEQVR4nO3dMU7cYBCAUW+U23A0Cs5CwdE4j1OlJAKywjvzvddu82vG39oy0nI7z/M8IOrX1QeAKwmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmANAGQJgDSBECaAEgTAGkCIE0ApAmAtN9XH+DRvL2+f/jZ88vTD57ke6af/6e5A5AmANIEQJoASBMAaQIgTQCk3c7zPK8+xD386/0397flbwrjA3DhX2t6CKMfgVz815u+g7EBTB/8JpN3MTKAyQPfaupOxgUwddAFE3czLgC4p1FvgT7zDTP9rcSj27aDVXeASYOfatuM1wSwbTGPbNOs1wQA3yEA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIW/NfIif+KBPXcwcgTQCkrXkE2vRbNRNseeR0ByBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIEwBpAiBNAKQJgDQBkCYA0gRAmgBIWxPA2+v71UfI2DTrNQEcx67FPKptM76d53lefYiv2LaAbZ5fnq4+wpesugPAV40LYNo3TMnE3YwL4DhmDnq7qTsZGcBxzB34RpN3MTaA45g9+C2m72DcW6CPeDv0s6Zf+H+tCQC+Y/QjEPwvAZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZAmANIEQJoASBMAaQIgTQCkCYA0AZD2B/SPXl8i9q7LAAAAAElFTkSuQmCC',sizes:'192x192',type:'image/png'},{src:'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAgAAAAIACAYAAAD0eNT6AAAJxklEQVR4nO3dS27iQBRAUafFblgaA9bCgKWxHvcoUrpF+CROjOueswBUg7xXN7ZC3uZ5nicAIOXP2gcAAH6fAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCdmsfAJZ2Pl0W+6zDcb/YZ/G7/BzAbZ4AAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABL3N8zyvfQhe3/l0WfsIwIMOx/3aR2ADBABXufBhHIKAawQA/3Dxw7iEAB8JAKZpcvFDiRBgmgRAnosfuoRAm78CCHP5Q5sd0CYAogw+ME12QZlXADGGHfiMVwItngCEuPyBW+yIFgEQYbCBR9gVHQIAAIIEQICiB55hZzQIgMEZZOAr7I7xCYCBGWDgO+yQsQkAAAgSAINS7sAS7JJxCQAACBIAA1LswJLslDEJAAAI8r8ABvPTpe67wuF1mX+esVv7AGyDwYfX9z6nHtnzCK8AuMvlD9tiZnmEAOAmiwS2yexyjwAYyNKP/SwQ2LalZ9irhbEIAAAIEgBc5bd/GINZ5jMCAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAEDQbu0D8JrOp8vaRwDgB3kCAABBAgAAggQAAAQJAAAIEgAAECQAACBIAABAkAAAgCBfBMRVh+N+7SMAC/HFXlzjCQAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECAACCBAAABAkAAAgSAAAQJAAAIEgAAECQAACAIAEAAEECgKvOp8vaRwAWYJb5jAAAgCABMJDDcb/o5/nNAbZt6RleesewLgHATSIAtsnsco8A4C6LBLbFzPKI3doHYBveF4pHgPC6XPw8422e53ntQ7AsSwBYmvgfj1cAABAkAAak1IEl2SljEgAAECQABqXYgSXYJeMSAAAQJAAGptyB77BDxiYABmeAga+wO8YnAAIMMvAMO6NBAABAkACIUPTAI+yKDgEQYrCBW+yIFv8LIMr/CwDeufibPAGIMvDANNkFZQIgzOBDmx3Q5hUA0zR5JQAlLn6mSQDwHyEA43Lx85EA4CohAONw8XONAOAhggC2w4XPIwQAAAT5KwAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABAkAAAgSAAAQJAAAIAgAQAAQQIAAIIEAAAECQAACBIAABD0F9FH0buqWSHVAAAAAElFTkSuQmCC',sizes:'512x512',type:'image/png',purpose:'any maskable'}]};
         const _blob = new Blob([JSON.stringify(_manifest)], {type:'application/manifest+json'});
         document.head.insertAdjacentHTML('beforeend','<link rel="manifest" href="'+URL.createObjectURL(_blob)+'">');
     </script>
@@ -19,9 +19,10 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..900&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
     <style>
         /* ═══════════════════════════════════════════════════════════════════
-           DESIGN v2.30: samme stil som Prosjekt-planlegger i Kontor-temaet.
-           Mørk toppstripe, grått sidepanel for admin, mono-etiketter i store
-           bokstaver, svarte gruppeblokker med teller, tynne linjer.
+           DESIGN v2.32: Rallly-preg på v2.30-oppsettet (samme plassering).
+           Lys toppstripe, myke grå flater og linjer, runde hjørner (8/12 px),
+           nesten svarte hovedknapper, lys grønn fyll for valgt/kan,
+           vanlig skrift i etiketter (ingen mono/store bokstaver).
            Alle farger er variabler her; ny CSS skal bruke dem, ikke faste koder.
            Mål i rem (skaleres med html-skriftstørrelsen), kanter/skygger i px.
            ═══════════════════════════════════════════════════════════════════ */
@@ -31,36 +32,44 @@
             --blekk:       #18181b;   /* tekst, streker, svarte blokker */
             --papir:       #f5f5f6;   /* bakgrunn */
             --papir-lys:   #ffffff;   /* kort, felt, tabeller */
-            --sand:        #ececef;   /* sidepanel */
-            --topp:        #18181b;   /* toppstripe */
-            --aksent:      #5b5bd6;
-            --aksent-mørk: #4848c4;
-            --aksent-lys:  #e8e8fb;
-            --aksent-mid:  #bdbdf0;
+            --sand:        #fafafa;   /* sidepanel */
+            --topp:        #ffffff;   /* toppstripe */
+            --flate:       #ececef;   /* grå blokker, segmentvalg */
+            --aksent:      #27272a;   /* hovedknapper (nesten svart, som Rallly) */
+            --aksent-mørk: #18181b;
+            --aksent-lys:  #f1f1f3;
+            --aksent-mid:  #d4d4d8;
             --blå:         #2563eb;
             --gul:         #fde68a;
             --fare:        #dc2626;
             --fare-lys:    #fde2e2;
-            --grønn:       #2f7d4f;   /* valgt / kan: dager, tider, ja-merker (5:1 mot hvit) */
-            --grønn-mørk:  #256640;
-            --ok:          var(--grønn);
+            --grønn:       #22c55e;   /* valgt / kan: kant, ja-merker (Rallly-grønn) */
+            --grønn-mørk:  #16a34a;
+            --grønn-lys:   #dcfce7;   /* fyll på valgte dager og tider */
+            --grønn-hover: #bbf7d0;
+            --grønn-tekst: #166534;   /* tekst på grønn-lys (god kontrast) */
+            --ok:          #15803d;   /* grønn tekst på hvit */
             --dempet:      #6b6b74;
             --svak:        #b4b4bb;   /* dager som ikke kan velges */
-            --linje:       #e3e3e8;   /* svak skillelinje */
-            --ramme-farge: #d4d4d8;
+            --linje:       #ececef;   /* svak skillelinje */
+            --ramme-farge: #e0e0e4;
             --plassholder: #a1a1aa;
             --lys:         #ffffff;   /* tekst på mørk eller farget bunn */
             --lys-dempet:  rgba(255,255,255,.75);
-            --topp-tekst:  #e4e4e7;
-            --topp-dempet: #a1a1aa;
-            --hover:       rgba(253,230,138,.38);
+            --topp-tekst:  #3f3f46;
+            --topp-dempet: #71717a;
+            --avatar-bg:   #cffafe;
+            --avatar-tekst:#0e7490;
+            --hover:       rgba(24,24,27,.04);
             --hover-mork:  rgba(24,24,27,.05);
-            --hover-lys:   rgba(255,255,255,.1);
+            --hover-lys:   rgba(24,24,27,.05);
             --overlay:     rgba(24,24,27,.4);
-            --skygge:      0 1px 2px rgba(24,24,27,.06), 0 4px 14px rgba(24,24,27,.07);
+            --skygge-liten:0 1px 2px rgba(24,24,27,.05);
+            --skygge:      0 1px 2px rgba(24,24,27,.04), 0 2px 8px rgba(24,24,27,.05);
             --skygge-stor: 0 12px 32px rgba(24,24,27,.14);
             --ramme:       1px solid var(--ramme-farge);
-            --hjorne:      6px;
+            --hjorne:      8px;       /* knapper, felt, rader */
+            --hjorne-stor: 12px;      /* kort, tabeller, modaler */
             --app-bredde:  82.5rem;
             --font: 'Inter', system-ui, -apple-system, sans-serif;
             --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
@@ -90,37 +99,37 @@
         }
         .login-kort {
             width: 100%; max-width: 22.5rem; background: var(--papir-lys); border: var(--ramme);
-            border-radius: var(--hjorne); box-shadow: var(--skygge); padding: 2.25rem 2rem 1.75rem;
+            border-radius: var(--hjorne-stor); box-shadow: var(--skygge); padding: 2.25rem 2rem 1.75rem;
             display: grid; gap: 1.125rem;
         }
-        .login-logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 800; font-size: 1.125rem; }
+        .login-logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; font-size: 1.125rem; }
         .login-tekst { color: var(--dempet); }
         .login-kort .knapp { width: 100%; padding: 0.75rem 1rem; }
-        .login-versjon { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .08em; color: var(--dempet); }
+        .login-versjon { font-size: 0.75rem; color: var(--dempet); }
 
         /* ── Toppstripe ── */
         .toppstripe {
-            background: var(--topp); color: var(--lys); height: 4rem; display: flex; align-items: center;
+            background: var(--topp); color: var(--blekk); border-bottom: 1px solid var(--linje); height: 4rem; display: flex; align-items: center;
             justify-content: space-between; gap: 1rem; padding: 0 1.375rem; position: sticky; top: 0; z-index: 100;
         }
         #appHeader { display: none; }   /* vises for admin fra JS */
-        .logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 800; font-size: 0.9375rem; letter-spacing: .02em; min-width: 0; }
+        .logo { display: flex; align-items: center; gap: 0.75rem; font-weight: 700; font-size: 0.9375rem; min-width: 0; }
         .logo-rute {
             width: 2.125rem; height: 2.125rem; border-radius: var(--hjorne); background: var(--aksent); color: var(--lys);
             display: grid; place-items: center; font-weight: 900; font-size: 1.0625rem; flex-shrink: 0;
         }
-        .logo .app-version { font-family: var(--mono); font-size: 0.6875rem; font-weight: 500; letter-spacing: .06em; color: var(--topp-dempet); }
+        .logo .app-version { font-size: 0.75rem; font-weight: 500; color: var(--topp-dempet); }
         .topp-hoyre { display: flex; align-items: center; gap: 0.625rem; color: var(--topp-tekst); min-width: 0; }
         .bruker-navn, .arrangor { font-size: 0.8125rem; color: var(--topp-dempet); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
         .avatar {
-            width: 2.375rem; height: 2.375rem; border-radius: 50%; background: var(--blå); color: var(--lys); flex-shrink: 0;
-            display: grid; place-items: center; font-weight: 800; font-size: 0.8125rem; letter-spacing: .02em;
+            width: 2.375rem; height: 2.375rem; border-radius: 50%; background: var(--avatar-bg); color: var(--avatar-tekst); flex-shrink: 0;
+            display: grid; place-items: center; font-weight: 700; font-size: 0.8125rem; letter-spacing: .02em;
         }
         .header-knapp {
             width: 2.375rem; height: 2.375rem; border-radius: var(--hjorne); color: var(--topp-tekst);
             display: grid; place-items: center; flex-shrink: 0;
         }
-        .header-knapp:hover { background: var(--hover-lys); color: var(--lys); }
+        .header-knapp:hover { background: var(--hover-lys); color: var(--blekk); }
         @media (max-width: 600px) { .bruker-navn { display: none; } .toppstripe { padding: 0 1rem; } }
 
         /* ── Paneler og oppsett ── */
@@ -132,7 +141,7 @@
         @media (min-width: 900px) {
             #sidepanel {
                 display: block; width: 16.5rem; flex-shrink: 0; background: var(--sand);
-                border-right: 3px solid var(--blekk); padding: 1.75rem 1rem 2.25rem;
+                border-right: 1px solid var(--linje); padding: 1.75rem 1rem 2.25rem;
                 position: sticky; top: 4rem; height: calc(100vh - 4rem); overflow-y: auto;
             }
             .hoved { padding: 2rem 2.75rem 4.5rem; }
@@ -141,37 +150,37 @@
         }
 
         /* ── Sidepanel ── */
-        .sp-gruppe { font-family: var(--mono); font-size: 0.75rem; letter-spacing: .2em; text-transform: uppercase; color: var(--dempet); margin: 0 0 0.5rem 1.125rem; }
+        .sp-gruppe { font-size: 0.8125rem; font-weight: 500; color: var(--dempet); margin: 0 0 0.5rem 1.125rem; }
         .sp-lenke {
             display: flex; align-items: center; justify-content: space-between; gap: 0.625rem; width: 100%;
             padding: 0.5rem 1.125rem; margin-bottom: 2px; border-radius: var(--hjorne);
             font-size: 1rem; font-weight: 500; color: var(--blekk); text-align: left;
         }
         .sp-lenke:hover { background: var(--hover-mork); }
-        .sp-lenke.aktiv { background: var(--aksent); color: var(--lys); font-weight: 800; }
-        .sp-tall { font-family: var(--mono); font-size: 0.875rem; font-weight: 400; color: var(--dempet); }
-        .sp-lenke.aktiv .sp-tall { color: var(--lys-dempet); }
+        .sp-lenke.aktiv { background: var(--papir-lys); color: var(--blekk); font-weight: 600; box-shadow: var(--skygge-liten), 0 0 0 1px var(--linje); }
+        .sp-tall { font-size: 0.875rem; font-weight: 400; color: var(--dempet); }
+        .sp-lenke.aktiv .sp-tall { color: var(--dempet); }
         .sp-skille { height: 1.75rem; }
         .sp-møte { justify-content: flex-start; gap: 0.875rem; padding: 0.4375rem 1.125rem; }
-        .sp-møte.aktiv { background: var(--blekk); color: var(--lys); font-weight: 600; }
+        .sp-møte.aktiv { background: var(--papir-lys); color: var(--blekk); font-weight: 600; box-shadow: var(--skygge-liten), 0 0 0 1px var(--linje); }
         .sp-prikk { width: 0.6875rem; height: 0.6875rem; border-radius: 50%; flex-shrink: 0; }
         .sp-møte-tekst { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 0.125rem; }
         .sp-møte-navn { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-        .sp-møte-meta { font-family: var(--mono); font-size: 0.6875rem; font-weight: 400; color: var(--dempet); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-        .sp-møte.aktiv .sp-møte-meta { color: var(--lys-dempet); }
+        .sp-møte-meta { font-size: 0.75rem; font-weight: 400; color: var(--dempet); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+        .sp-møte.aktiv .sp-møte-meta { color: var(--dempet); }
         .sp-ny { color: var(--dempet); font-size: 0.9375rem; margin-top: 0.25rem; }
 
         /* ── Sidehode: mono dato, stor tittel, handlinger ── */
         .side-hode { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin: 0 0 1.5rem; flex-wrap: wrap; }
         .side-hode-tekst { min-width: 0; flex: 1 1 20rem; }
-        .side-dato { font-family: var(--mono); color: var(--blå); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 0.375rem; font-weight: 500; }
+        .side-dato { color: var(--dempet); font-size: 0.8125rem; margin-bottom: 0.375rem; font-weight: 500; }
         .side-dato:empty { display: none; }
-        .side-tittel { font-weight: 900; font-size: 1.875rem; line-height: 1.1; letter-spacing: -0.02em; text-wrap: balance; overflow-wrap: anywhere; }
+        .side-tittel { font-weight: 700; font-size: 1.875rem; line-height: 1.15; letter-spacing: -0.015em; text-wrap: balance; overflow-wrap: anywhere; }
         .side-besk { color: var(--dempet); margin-top: 0.5rem; max-width: 62ch; white-space: pre-line; overflow-wrap: anywhere; }
         .side-besk:empty { display: none; }
         .side-handlinger { display: flex; gap: 0.625rem; flex-wrap: wrap; }
         .tilbake {
-            font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase;
+            font-size: 0.875rem; font-weight: 500;
             color: var(--dempet); display: inline-flex; align-items: center; gap: 0.375rem; margin: 0 0 1rem;
         }
         .tilbake:hover { color: var(--blekk); }
@@ -180,12 +189,12 @@
         .gruppe { display: flex; align-items: center; gap: 0.75rem; margin: 2rem 0 0.875rem; }
         .gruppe:first-child { margin-top: 0; }
         .gruppe-blokk {
-            font-family: var(--mono); font-size: 0.6875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
-            background: var(--blekk); color: var(--lys); padding: 0.3125rem 0.625rem; white-space: nowrap;
+            font-size: 0.8125rem; font-weight: 600;
+            background: var(--flate); color: var(--blekk); padding: 0.25rem 0.625rem; border-radius: 6px; white-space: nowrap;
         }
-        .gruppe-blokk.aksent { background: var(--aksent); }
-        .gruppe-strek { flex: 1; height: 1px; background: var(--ramme-farge); }
-        .gruppe-teller { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase; color: var(--dempet); white-space: nowrap; }
+        .gruppe-blokk.aksent { background: var(--flate); }
+        .gruppe-strek { flex: 1; height: 1px; background: var(--linje); }
+        .gruppe-teller { font-size: 0.8125rem; color: var(--dempet); white-space: nowrap; }
 
         /* ── Rader i oversikten og papirkurven ── */
         .møterad {
@@ -193,16 +202,16 @@
             border-bottom: 1px solid var(--linje); text-align: left; font-size: 0.9375rem;
         }
         button.møterad:hover { background: var(--hover); }
-        .møterad-merke { width: 0.625rem; height: 0.625rem; flex-shrink: 0; }
+        .møterad-merke { width: 0.625rem; height: 0.625rem; border-radius: 50%; flex-shrink: 0; }
         .møterad-tittel { flex: 1; min-width: 0; font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         .chip {
-            font-family: var(--mono); font-size: 0.65625rem; letter-spacing: .08em; text-transform: uppercase;
-            padding: 0.1875rem 0.4375rem; white-space: nowrap; flex-shrink: 0; border: 1px solid transparent;
+            font-size: 0.75rem; font-weight: 500; border-radius: 6px;
+            padding: 0.125rem 0.5rem; white-space: nowrap; flex-shrink: 0; border: 1px solid transparent;
         }
-        .chip.svart { background: var(--blekk); color: var(--lys); }
-        .chip.kant { border-color: var(--ramme-farge); color: var(--dempet); }
-        .chip.blå { border-color: var(--blå); color: var(--blå); }
-        .chip.ok { background: var(--ok); color: var(--lys); }
+        .chip.svart { background: var(--flate); color: var(--blekk); }
+        .chip.kant { border-color: var(--ramme-farge); background: var(--papir-lys); color: var(--dempet); }
+        .chip.blå { border-color: var(--blå); background: var(--papir-lys); color: var(--blå); }
+        .chip.ok { background: var(--grønn-lys); border-color: var(--grønn); color: var(--grønn-tekst); }
         .møterad .knapp { flex-shrink: 0; }
         @media (max-width: 600px) {
             .møterad { flex-wrap: wrap; row-gap: 0.375rem; }
@@ -217,7 +226,7 @@
         .knapp {
             display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
             border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); color: var(--blekk);
-            padding: 0.625rem 1.125rem; font-weight: 700; font-size: 0.875rem; line-height: 1.2;
+            padding: 0.625rem 1.125rem; font-weight: 600; font-size: 0.875rem; line-height: 1.2; box-shadow: var(--skygge-liten);
             text-decoration: none; white-space: nowrap; transition: background .12s, border-color .12s;
         }
         .knapp:hover { background: var(--hover); }
@@ -233,12 +242,11 @@
         .skjema { max-width: 40rem; }
         .felt { display: grid; gap: 0.375rem; margin-bottom: 1.375rem; }
         .felt-navn, .felt > label {
-            font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .12em; text-transform: uppercase;
-            color: var(--dempet); font-weight: 500;
+            font-size: 0.875rem; color: var(--blekk); font-weight: 500;
         }
         .hint { font-size: 0.8125rem; color: var(--dempet); }
         input[type="text"], input[type="date"], textarea, select {
-            width: 100%; border: 1.5px solid var(--ramme-farge); border-radius: var(--hjorne); background: var(--papir-lys);
+            width: 100%; border: 1px solid var(--ramme-farge); border-radius: var(--hjorne); background: var(--papir-lys); box-shadow: var(--skygge-liten);
             padding: 0.625rem 0.75rem; font-family: var(--font); font-size: 1rem; color: var(--blekk);
         }
         input[type="date"] { -webkit-appearance: none; appearance: none; min-height: 2.75rem; }
@@ -247,41 +255,40 @@
             background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%236b6b74' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 9 12 15 18 9'/%3E%3C/svg%3E");
             background-repeat: no-repeat; background-position: right 0.75rem center;
         }
-        input:focus, textarea:focus, select:focus { outline: none; border-color: var(--blekk); }
+        input:focus, textarea:focus, select:focus { outline: none; border-color: var(--dempet); box-shadow: 0 0 0 3px rgba(24,24,27,.08); }
         input::placeholder, textarea::placeholder { color: var(--plassholder); }
         textarea { resize: vertical; min-height: 5rem; }
         input[readonly] { color: var(--dempet); }
         .to-felt { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; max-width: 36rem; }
 
         /* Hendelsestype: segmentert valg */
-        .type-toggle { display: inline-flex; border: var(--ramme); border-radius: var(--hjorne); overflow: hidden; background: var(--papir-lys); justify-self: start; }
+        .type-toggle { display: inline-flex; gap: 2px; padding: 3px; border-radius: var(--hjorne); background: var(--flate); justify-self: start; }
         .type-toggle button {
-            padding: 0.5625rem 0.9375rem; font-weight: 600; font-size: 0.875rem; color: var(--dempet);
+            padding: 0.5rem 0.9375rem; font-weight: 600; font-size: 0.875rem; color: var(--dempet); border-radius: 6px;
             display: inline-flex; align-items: center; justify-content: center; gap: 0.4375rem;
         }
-        .type-toggle button + button { border-left: var(--ramme); }
-        .type-toggle button:hover:not(.aktiv) { background: var(--hover); color: var(--blekk); }
-        .type-toggle button.aktiv { background: var(--blekk); color: var(--lys); }
+        .type-toggle button:hover:not(.aktiv) { color: var(--blekk); }
+        .type-toggle button.aktiv { background: var(--papir-lys); color: var(--blekk); box-shadow: var(--skygge-liten), 0 0 0 1px var(--linje); }
         @media (max-width: 600px) { .type-toggle { display: flex; justify-self: stretch; } .type-toggle button { flex: 1; } }
 
         /* ── Kalender: faste, små dagsruter (admin og deltaker) ── */
         .mnd-rad { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.5rem 1.75rem; }
-        .mnd-navn { font-family: var(--mono); font-size: 0.71875rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; margin: 0 0 0.5rem; }
+        .mnd-navn { font-size: 0.875rem; font-weight: 600; margin: 0 0 0.5rem; }
         .mnd-nav { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.625rem; }
         .mnd-nav .mnd-navn { margin: 0; min-width: 10rem; text-align: center; }
         .dag-grid { display: grid; grid-template-columns: repeat(7, 2.25rem); gap: 0.25rem; }
-        .ukedag { font-family: var(--mono); font-size: 0.625rem; color: var(--dempet); text-align: center; letter-spacing: .04em; padding-bottom: 0.125rem; }
+        .ukedag { font-size: 0.6875rem; font-weight: 500; color: var(--dempet); text-align: center; padding-bottom: 0.125rem; }
         .dag {
             height: 2.25rem; border-radius: var(--hjorne); display: grid; place-items: center; position: relative;
             font-size: 0.8125rem; font-weight: 600; font-variant-numeric: tabular-nums; color: var(--svak);
-            border: 1.5px solid transparent; user-select: none;
+            border: 1px solid transparent; user-select: none;
         }
         .dag.kand { background: var(--papir-lys); border-color: var(--ramme-farge); color: var(--blekk); cursor: pointer; }
-        .dag.kand:hover { border-color: var(--blekk); }
+        .dag.kand:hover { border-color: var(--dempet); }
         .dag.i-dag { box-shadow: inset 0 -3px 0 var(--blå); }
-        .dag.valgt { background: var(--grønn); border-color: var(--grønn); color: var(--lys); }
-        .dag.valgt:hover { background: var(--grønn-mørk); border-color: var(--grønn-mørk); }
-        .dag.valgt::after { content: ""; position: absolute; right: 3px; top: 3px; width: 5px; height: 5px; border-radius: 50%; background: var(--lys); }
+        .dag.valgt { background: var(--grønn-lys); border-color: var(--grønn); color: var(--grønn-tekst); }
+        .dag.valgt:hover { background: var(--grønn-hover); border-color: var(--grønn-mørk); }
+        .dag.valgt::after { content: ""; position: absolute; right: 3px; top: 3px; width: 5px; height: 5px; border-radius: 50%; background: var(--grønn); }
         @media (max-width: 600px) {
             .dag-grid { grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 0.3125rem; }
             .dag { height: 2.625rem; font-size: 0.875rem; }
@@ -300,14 +307,14 @@
 
         /* ── Admin: timeplan for å legge inn tidspunkter (høydene regnes i px i JS) ── */
         .timeplan-nav { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.625rem; max-width: 36rem; }
-        .timeplan-dato { flex: 1; font-family: var(--mono); font-size: 0.71875rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; text-align: center; }
+        .timeplan-dato { flex: 1; font-size: 0.875rem; font-weight: 600; text-align: center; }
         .timeplan-nav-knapp {
             width: 2.125rem; height: 2.125rem; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys);
             display: grid; place-items: center; color: var(--blekk); flex-shrink: 0;
         }
         .timeplan-nav-knapp:hover { background: var(--hover); }
         .timeplan-wrapper {
-            height: 17.5rem; overflow-y: auto; border: var(--ramme); border-radius: var(--hjorne);
+            height: 17.5rem; overflow-y: auto; border: var(--ramme); border-radius: var(--hjorne-stor);
             background: var(--papir-lys); scroll-behavior: smooth; max-width: 36rem;
         }
         .timeplan-grid { position: relative; overflow: hidden; }
@@ -317,16 +324,16 @@
         .timeplan-slot.hel-time { border-bottom: 1px solid var(--ramme-farge); }
         .timeplan-slot.stiplet { border-bottom: 1px dashed var(--linje); }
         .timeplan-tid {
-            width: 3.25rem; min-width: 3.25rem; font-family: var(--mono); font-size: 0.625rem; color: var(--dempet);
+            width: 3.25rem; min-width: 3.25rem; font-size: 0.6875rem; color: var(--dempet);
             padding: 2px 6px; border-right: 1px solid var(--linje); background: var(--papir); align-self: stretch;
         }
         .timeplan-innhold { flex: 1; position: relative; }
         .timeplan-blokk {
-            position: absolute; left: 4px; right: 4px; background: var(--grønn); border-radius: 4px; z-index: 2;
-            display: flex; align-items: center; padding: 0 8px; font-family: var(--mono); font-size: 0.6875rem;
-            font-weight: 700; color: var(--lys); overflow: hidden; cursor: pointer;
+            position: absolute; left: 4px; right: 4px; background: var(--grønn-lys); border: 1px solid var(--grønn); border-radius: 6px; z-index: 2;
+            display: flex; align-items: center; padding: 0 8px; font-size: 0.75rem;
+            font-weight: 600; color: var(--grønn-tekst); overflow: hidden; cursor: pointer;
         }
-        .timeplan-blokk:hover { background: var(--grønn-mørk); }
+        .timeplan-blokk:hover { background: var(--grønn-hover); }
         @media (max-width: 600px) {
             .timeplan-slot { height: 32px; }
             .timeplan-wrapper { height: 20rem; }
@@ -335,26 +342,29 @@
 
         /* ── Svartabell (admin og deltaker) ── */
         .tabell-ramme { position: relative; }
-        .tabell-rulle { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); }
+        .tabell-rulle { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne-stor); background: var(--papir-lys); box-shadow: var(--skygge-liten); }
         .tabell-ramme.kan-rulle::after {
             content: ""; position: absolute; top: 1px; right: 1px; bottom: 1px; width: 3rem; pointer-events: none;
-            background: linear-gradient(to right, transparent, var(--papir-lys)); border-radius: 0 var(--hjorne) var(--hjorne) 0;
+            background: linear-gradient(to right, transparent, var(--papir-lys)); border-radius: 0 var(--hjorne-stor) var(--hjorne-stor) 0;
         }
         .svar-tabell { border-collapse: collapse; font-size: 0.8125rem; min-width: 100%; }
         .svar-tabell th, .svar-tabell td { padding: 0.4375rem 0.5625rem; border-bottom: 1px solid var(--linje); text-align: center; white-space: nowrap; }
         .svar-tabell tbody tr:last-child td { border-bottom: 0; }
         .svar-tabell th {
-            font-family: var(--mono); font-size: 0.625rem; letter-spacing: .06em; text-transform: uppercase;
+            font-size: 0.75rem;
             color: var(--dempet); font-weight: 500; vertical-align: bottom; line-height: 1.4;
         }
-        .svar-tabell th.alle { background: var(--gul); color: var(--blekk); font-weight: 700; }
+        .svar-tabell th.alle { background: var(--grønn-lys); color: var(--grønn-tekst); font-weight: 600; }
         .svar-tabell th.flest { background: var(--aksent-lys); color: var(--blekk); }
         .svar-tabell th:first-child, .svar-tabell td:first-child {
             text-align: left; position: sticky; left: 0; background: var(--papir-lys); z-index: 1;
         }
         .svar-tabell td:first-child { font-weight: 700; }
         .svar-tabell tr.deg td { background: var(--aksent-lys); }
-        .ja-merke { display: inline-block; width: 0.75rem; height: 0.75rem; border-radius: 3px; background: var(--grønn); vertical-align: middle; }
+        .ja-merke {
+            display: inline-block; width: 1rem; height: 1rem; border-radius: 50%; vertical-align: middle; background: var(--grønn)
+            url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpolyline points='6 12.5 10.5 17 18 8'/%3E%3C/svg%3E") center / 70% no-repeat;
+        }
         .nei-merke { color: var(--svak); }
         .slett-deltaker { color: var(--dempet); display: inline-flex; vertical-align: -2px; margin-right: 0.5rem; }
         .slett-deltaker:hover { color: var(--fare); }
@@ -365,7 +375,7 @@
             display: flex; align-items: center; gap: 0.75rem; padding: 0.5rem 0.625rem;
             background: var(--papir-lys); border: 1px solid var(--linje); border-radius: var(--hjorne);
         }
-        .beste-plass { font-family: var(--mono); font-size: 0.6875rem; color: var(--dempet); width: 1.25rem; flex-shrink: 0; }
+        .beste-plass { font-size: 0.75rem; color: var(--dempet); width: 1.25rem; flex-shrink: 0; }
         .beste-tekst { flex: 1; min-width: 0; }
         .beste-tekst b { font-weight: 600; }
         .beste-hvem { display: block; font-size: 0.75rem; color: var(--dempet); }
@@ -379,35 +389,35 @@
         @media (min-width: 900px) { .deltaker-innhold { padding: 2.25rem 2.75rem 5rem; } }
         .navnefelt { max-width: 22.5rem; margin-bottom: 1.75rem; }
         input.navn-tatt { border-color: var(--fare); }
-        .lagret-tekst { font-family: var(--mono); font-size: 0.6875rem; letter-spacing: .06em; color: var(--ok); margin-top: 0.625rem; }
+        .lagret-tekst { font-size: 0.8125rem; font-weight: 500; color: var(--ok); margin-top: 0.625rem; }
         .forklaring { display: flex; gap: 1rem; flex-wrap: wrap; font-size: 0.75rem; color: var(--dempet); margin: 0.625rem 0 0; }
         .forklaring span { display: inline-flex; align-items: center; gap: 0.375rem; }
         .forklaring i { width: 0.75rem; height: 0.75rem; border-radius: 3px; display: inline-block; }
 
         /* Tidspunkter for deltakere: én kolonne per dag (posisjonene regnes i px i JS) */
-        .slot-ramme { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne); background: var(--papir-lys); }
+        .slot-ramme { overflow-x: auto; border: var(--ramme); border-radius: var(--hjorne-stor); background: var(--papir-lys); box-shadow: var(--skygge-liten); }
         .slot-hode { display: flex; border-bottom: 1px solid var(--ramme-farge); background: var(--papir-lys); position: sticky; top: 0; z-index: 2; }
-        .slot-dag { flex: 1; text-align: center; font-family: var(--mono); font-size: 0.65625rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; padding: 0.4375rem 0.25rem 0.3125rem; line-height: 1.35; }
+        .slot-dag { flex: 1; text-align: center; font-size: 0.75rem; font-weight: 600; padding: 0.4375rem 0.25rem 0.3125rem; line-height: 1.35; }
         .slot-dag span { font-weight: 400; color: var(--dempet); }
-        .slot-time { position: absolute; right: 6px; font-family: var(--mono); font-size: 0.625rem; color: var(--dempet); transform: translateY(-50%); white-space: nowrap; }
+        .slot-time { position: absolute; right: 6px; font-size: 0.6875rem; color: var(--dempet); transform: translateY(-50%); white-space: nowrap; }
         .slot-kolonne { flex: 1; position: relative; border-left: 1px solid var(--linje); }
         .slot-strek { position: absolute; left: 0; right: 0; border-top: 1px solid var(--linje); }
         .slot {
-            position: absolute; left: 3px; right: 3px; border-radius: 4px; display: flex; align-items: center; justify-content: center;
-            font-family: var(--mono); font-size: 0.65625rem; font-weight: 700; text-align: center; cursor: pointer; user-select: none;
-            overflow: hidden; white-space: nowrap; background: var(--papir); border: 1.5px solid var(--ramme-farge); color: var(--blekk);
+            position: absolute; left: 3px; right: 3px; border-radius: 6px; display: flex; align-items: center; justify-content: center;
+            font-size: 0.75rem; font-weight: 600; text-align: center; cursor: pointer; user-select: none;
+            overflow: hidden; white-space: nowrap; background: var(--papir); border: 1px solid var(--ramme-farge); color: var(--blekk);
         }
-        .slot:hover { border-color: var(--blekk); }
-        .slot.valgt { background: var(--grønn); border-color: var(--grønn); color: var(--lys); }
-        .slot.valgt:hover { background: var(--grønn-mørk); border-color: var(--grønn-mørk); }
+        .slot:hover { border-color: var(--dempet); }
+        .slot.valgt { background: var(--grønn-lys); border-color: var(--grønn); color: var(--grønn-tekst); }
+        .slot.valgt:hover { background: var(--grønn-hover); border-color: var(--grønn-mørk); }
 
         /* ── Modaler ── */
         .modal { display: none; position: fixed; inset: 0; background: var(--overlay); z-index: 10000; align-items: center; justify-content: center; padding: 1rem; }
         .modal-boks {
-            background: var(--papir-lys); border: var(--ramme); border-radius: var(--hjorne); box-shadow: var(--skygge-stor);
+            background: var(--papir-lys); border: var(--ramme); border-radius: var(--hjorne-stor); box-shadow: var(--skygge-stor);
             padding: 1.75rem 1.5rem 1.375rem; width: 100%; max-width: 21rem; display: grid; gap: 0.5rem;
         }
-        .modal-tittel { font-weight: 850; font-size: 1.125rem; letter-spacing: -0.01em; line-height: 1.25; }
+        .modal-tittel { font-weight: 700; font-size: 1.125rem; letter-spacing: -0.01em; line-height: 1.25; }
         .modal-tekst { color: var(--dempet); font-size: 0.875rem; margin-bottom: 0.875rem; }
         .modal-boks .knapp { justify-self: end; }
 
@@ -425,13 +435,13 @@
                 <svg width="18" height="18" viewBox="0 0 48 48" aria-hidden="true"><path fill="currentColor" d="M44.5 20H24v8.5h11.8C34.7 33.9 30.1 37 24 37c-7.2 0-13-5.8-13-13s5.8-13 13-13c3.1 0 5.9 1.1 8.1 2.9l6.4-6.4C34.6 4.1 29.6 2 24 2 11.8 2 2 11.8 2 24s9.8 22 22 22c11 0 21-8 21-22 0-1.3-.2-2.7-.5-4z"/></svg>
                 Sign in with Google
             </button>
-            <div class="login-versjon app-version">v2.31</div>
+            <div class="login-versjon app-version">v2.32</div>
         </div>
     </div>
 
     <!-- Toppstripe (kun for admin) -->
     <header id="appHeader" class="toppstripe">
-        <div class="logo"><span class="logo-rute">S</span><span>Schedule</span><span class="app-version">v2.31</span></div>
+        <div class="logo"><span class="logo-rute">S</span><span>Schedule</span><span class="app-version">v2.32</span></div>
         <div class="topp-hoyre">
             <span class="bruker-navn" id="brukerNavn"></span>
             <span class="avatar" id="brukerAvatar" aria-hidden="true"></span>
@@ -509,7 +519,7 @@
         const db   = getFirestore(app);
 
         // ── Versjon (én kilde — skrives inn i begge badges) ──
-        const APP_VERSION = 'v2.31';
+        const APP_VERSION = 'v2.32';
         document.querySelectorAll('.app-version').forEach(el => el.textContent = APP_VERSION);
 
         // ── Papirkurv: myk sletting, permanent etter 30 dager ──
@@ -1563,7 +1573,7 @@
                 html += `</div>`;
             });
             html += `</div></div></div>`;
-            html += `<div class="forklaring"><span><i style="background:var(--grønn)"></i>Available</span><span><i style="background:var(--papir);border:1.5px solid var(--ramme-farge)"></i>Not selected</span></div>`;
+            html += `<div class="forklaring"><span><i style="background:var(--grønn-lys);border:1px solid var(--grønn)"></i>Available</span><span><i style="background:var(--papir);border:1px solid var(--ramme-farge)"></i>Not selected</span></div>`;
             html += deltakerKnapper(møteId, navn, false);
             html += deltakerOversikt(møteId, møte, stemmer, navn);
 
